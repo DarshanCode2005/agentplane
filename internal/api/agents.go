@@ -3,7 +3,7 @@ package api
 import (
 	"net/http"
 
-	"github.com/agentplane/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/models"
 )
 
 // POST /agents/search

@@ -11,8 +11,8 @@ import (
 	"github.com/coder/websocket"
 	"github.com/coder/websocket/wsjson"
 
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/transport"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/transport"
 )
 
 func bootstrapCachedAgent(t *testing.T, env *testEnv, agentID string, ttlSeconds int) {

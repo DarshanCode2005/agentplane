@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 func TestDisabled_NoConfigIsAlwaysUnlimited(t *testing.T) {

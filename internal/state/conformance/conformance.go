@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/state"
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/state"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 // StoreFactory creates a fresh, initialized Store for each test.

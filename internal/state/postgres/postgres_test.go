@@ -5,9 +5,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/agentplane/agentplane/internal/state"
-	"github.com/agentplane/agentplane/internal/state/conformance"
-	"github.com/agentplane/agentplane/internal/state/postgres"
+	"github.com/sharanharsoor/agentplane/internal/state"
+	"github.com/sharanharsoor/agentplane/internal/state/conformance"
+	"github.com/sharanharsoor/agentplane/internal/state/postgres"
 )
 
 func TestPostgresStore(t *testing.T) {

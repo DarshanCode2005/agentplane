@@ -7,7 +7,7 @@ import (
 
 	cronlib "github.com/robfig/cron/v3"
 
-	sqlitestore "github.com/agentplane/agentplane/internal/state/sqlite"
+	sqlitestore "github.com/sharanharsoor/agentplane/internal/state/sqlite"
 )
 
 func mustParse(t *testing.T, expr string) cronlib.Schedule {

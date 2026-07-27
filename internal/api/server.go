@@ -18,16 +18,16 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/agentplane/agentplane/internal/adminui"
-	"github.com/agentplane/agentplane/internal/connector"
-	"github.com/agentplane/agentplane/internal/hooks"
-	"github.com/agentplane/agentplane/internal/metrics"
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/ratelimit"
-	"github.com/agentplane/agentplane/internal/state"
-	"github.com/agentplane/agentplane/internal/tenant"
-	"github.com/agentplane/agentplane/internal/transport"
-	"github.com/agentplane/agentplane/internal/vectorstore"
+	"github.com/sharanharsoor/agentplane/internal/adminui"
+	"github.com/sharanharsoor/agentplane/internal/connector"
+	"github.com/sharanharsoor/agentplane/internal/hooks"
+	"github.com/sharanharsoor/agentplane/internal/metrics"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/ratelimit"
+	"github.com/sharanharsoor/agentplane/internal/state"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/transport"
+	"github.com/sharanharsoor/agentplane/internal/vectorstore"
 )
 
 // Server is the HTTP API server for the Agent Protocol.

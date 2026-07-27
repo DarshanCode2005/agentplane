@@ -10,8 +10,8 @@ import (
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 	"go.opentelemetry.io/otel/sdk/trace/tracetest"
 
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/transport"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/transport"
 )
 
 // withInMemoryTracing installs a real (always-sampling) TracerProvider

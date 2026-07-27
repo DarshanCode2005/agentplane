@@ -8,8 +8,8 @@ import (
 
 	goredis "github.com/redis/go-redis/v9"
 
-	"github.com/agentplane/agentplane/internal/transport"
-	redistransport "github.com/agentplane/agentplane/internal/transport/redis"
+	"github.com/sharanharsoor/agentplane/internal/transport"
+	redistransport "github.com/sharanharsoor/agentplane/internal/transport/redis"
 )
 
 // Verifies the package's own claim: "the production transport for multi-node

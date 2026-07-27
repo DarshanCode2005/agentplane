@@ -19,7 +19,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/transport"
+	"github.com/sharanharsoor/agentplane/internal/transport"
 )
 
 // Factory functions that tests use to create fresh instances.

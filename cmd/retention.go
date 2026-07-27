@@ -5,9 +5,9 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/config"
-	"github.com/agentplane/agentplane/internal/state"
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/config"
+	"github.com/sharanharsoor/agentplane/internal/state"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 // retentionConfig is the resolved, ready-to-use form of config.RetentionEntry

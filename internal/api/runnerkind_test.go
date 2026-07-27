@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/models"
 )
 
 // TestCreateRun_RoutesToAgentsDeclaredRunnerKind proves a run is assigned

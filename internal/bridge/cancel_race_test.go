@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	pb "github.com/agentplane/agentplane/internal/bridge/runnerpb"
-	"github.com/agentplane/agentplane/internal/transport"
-	"github.com/agentplane/agentplane/internal/transport/inprocess"
+	pb "github.com/sharanharsoor/agentplane/internal/bridge/runnerpb"
+	"github.com/sharanharsoor/agentplane/internal/transport"
+	"github.com/sharanharsoor/agentplane/internal/transport/inprocess"
 )
 
 // TestGetJob_CancelImmediatelyAfterDispatch guards against a regression where

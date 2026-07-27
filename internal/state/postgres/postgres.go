@@ -14,9 +14,9 @@ import (
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/state"
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/state"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 // Store implements state.Store with a PostgreSQL database.

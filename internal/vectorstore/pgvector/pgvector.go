@@ -18,8 +18,8 @@ import (
 	pgvec "github.com/pgvector/pgvector-go"
 	pgxvector "github.com/pgvector/pgvector-go/pgx"
 
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 // Store implements vectorstore.VectorStore with PostgreSQL + pgvector.

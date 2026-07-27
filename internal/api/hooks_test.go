@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/hooks"
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/transport"
+	"github.com/sharanharsoor/agentplane/internal/hooks"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/transport"
 )
 
 type testSink struct {

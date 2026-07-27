@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 // TestAdminOverview_AggregatesAcrossTenants proves /admin-api/overview counts

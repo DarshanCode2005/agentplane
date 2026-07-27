@@ -13,8 +13,8 @@ import (
 
 	"golang.org/x/time/rate"
 
-	"github.com/agentplane/agentplane/internal/auth"
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/auth"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 // Rule configures one token bucket: RPS is the sustained rate, Burst is the

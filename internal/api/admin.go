@@ -35,8 +35,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 // withSystemContext wraps a handler that already reads r.Context() (every

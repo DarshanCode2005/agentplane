@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/agentplane/agentplane/internal/transport"
-	redistransport "github.com/agentplane/agentplane/internal/transport/redis"
+	"github.com/sharanharsoor/agentplane/internal/transport"
+	redistransport "github.com/sharanharsoor/agentplane/internal/transport/redis"
 )
 
 // These mirror internal/transport/inprocess/reclaim_test.go so both queue

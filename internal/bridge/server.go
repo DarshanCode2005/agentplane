@@ -12,8 +12,8 @@ import (
 	"sync"
 	"time"
 
-	pb "github.com/agentplane/agentplane/internal/bridge/runnerpb"
-	"github.com/agentplane/agentplane/internal/transport"
+	pb "github.com/sharanharsoor/agentplane/internal/bridge/runnerpb"
+	"github.com/sharanharsoor/agentplane/internal/transport"
 )
 
 // Server implements the RunnerService gRPC server.

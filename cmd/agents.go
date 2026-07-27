@@ -6,7 +6,7 @@ import (
 	"os"
 	"text/tabwriter"
 
-	"github.com/agentplane/agentplane/internal/config"
+	"github.com/sharanharsoor/agentplane/internal/config"
 )
 
 func cmdAgentsList(args []string) {

@@ -12,9 +12,9 @@ import (
 
 	_ "modernc.org/sqlite" // Pure-Go SQLite driver (no CGo)
 
-	"github.com/agentplane/agentplane/internal/models"
-	"github.com/agentplane/agentplane/internal/state"
-	"github.com/agentplane/agentplane/internal/tenant"
+	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/sharanharsoor/agentplane/internal/state"
+	"github.com/sharanharsoor/agentplane/internal/tenant"
 )
 
 // SQLiteStore implements state.Store with an embedded SQLite database.

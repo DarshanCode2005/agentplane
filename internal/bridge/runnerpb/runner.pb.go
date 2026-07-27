@@ -446,7 +446,7 @@ const file_runner_proto_rawDesc = "" +
 	"\x06GetJob\x12 .agentplane.runner.v0.GetJobRequest\x1a!.agentplane.runner.v0.GetJobResponse\x12[\n" +
 	"\fStreamEvents\x12 .agentplane.runner.v0.RunEventProto\x1a'.agentplane.runner.v0.StreamEventsResponse(\x01\x12_\n" +
 	"\fReportStatus\x12&.agentplane.runner.v0.ReportStatusRequest\x1a'.agentplane.runner.v0.ReportStatusResponse\x12Y\n" +
-	"\fWatchCancels\x12&.agentplane.runner.v0.WatchCancelsRequest\x1a\x1f.agentplane.runner.v0.CancelSignal0\x01B5Z3github.com/agentplane/agentplane/internal/bridge/runnerpbb\x06proto3"
+	"\fWatchCancels\x12&.agentplane.runner.v0.WatchCancelsRequest\x1a\x1f.agentplane.runner.v0.CancelSignal0\x01B;Z9github.com/sharanharsoor/agentplane/internal/bridge/runnerpbb\x06proto3"
 
 var (
 	file_runner_proto_rawDescOnce sync.Once
