@@ -1,6 +1,6 @@
 {
   "name": "agentplane-runner",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "AgentPlane Runner Protocol SDK for TypeScript/LangGraph.js -- connects to a AgentPlane control plane, executes LangGraph.js agents, and streams events back. TypeScript/Node equivalent of the Python runner (agentplane_runner), proving the Runner Protocol is genuinely language-agnostic.",
   "type": "module",
   "bin": {
