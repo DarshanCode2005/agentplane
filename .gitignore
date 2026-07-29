@@ -1,6 +1,8 @@
 # Go
 agentplane
 *.db
+*.db-shm
+*.db-wal
 
 # Node (admin-ui, typescript/agentplane-runner)
 node_modules/
