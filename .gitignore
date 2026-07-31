@@ -1,5 +1,5 @@
-# Go
-agentplane
+# Go (root binary only -- not deploy/helm/agentplane or other paths)
+/agentplane
 *.db
 *.db-shm
 *.db-wal
