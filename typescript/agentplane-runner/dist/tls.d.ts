@@ -2,9 +2,14 @@ import { type ChannelCredentials } from "@grpc/grpc-js";
 import { Agent } from "undici";
 /**
  * Returns TLS channel credentials for createRunnerClient, or undefined
- * if AGENTPLANE_TLS_CA_FILE is unset -- callers should fall back to
- * credentials.createInsecure() in that case, preserving today's default
- * plaintext behavior exactly.
+ * if neither AGENTPLANE_TLS_CA_FILE nor AGENTPLANE_GRPC_TLS is set -- callers
+ * should fall back to credentials.createInsecure() in that case,
+ * preserving today's default plaintext behavior exactly.
+ *
+ * rootCerts is undefined (system trust store, via createSsl's own
+ * fallback chain) when AGENTPLANE_TLS_CA_FILE is unset but
+ * AGENTPLANE_GRPC_TLS is -- see this module's own doc comment for why
+ * that combination needs to exist at all.
  */
 export declare function grpcChannelCredentials(): ChannelCredentials | undefined;
 /**
