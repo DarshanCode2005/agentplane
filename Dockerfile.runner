@@ -1,20 +1,27 @@
 # Python runner for AgentPlane — executes LangGraph agents and streams
-# events back to the control plane via gRPC.
+# events back to the control plane via gRPC. Runs as non-root (uid 65532).
 
 FROM python:3.12-slim
 WORKDIR /app
+
+RUN groupadd --gid 65532 agentplane && \
+    useradd --uid 65532 --gid 65532 --create-home --home-dir /home/agentplane agentplane
 
 COPY python/requirements.txt ./python/requirements.txt
 COPY python/ ./python/
 COPY examples/ ./examples/
 
-RUN pip install --no-cache-dir -r python/requirements.txt
+RUN pip install --no-cache-dir -r python/requirements.txt && \
+    chown -R agentplane:agentplane /app
 
 ENV PYTHONUNBUFFERED=1
 # agentplane_runner package lives at /app/python/agentplane_runner -- PYTHONPATH
 # must include /app/python for `python -m agentplane_runner` to resolve it
 # (same convention as local dev: PYTHONPATH=python python -m agentplane_runner).
 ENV PYTHONPATH=/app/python
+ENV HOME=/home/agentplane
+
+USER agentplane
 
 ENTRYPOINT ["python", "-m", "agentplane_runner"]
 CMD ["--config", "/app/examples/all_agents/langgraph.json"]

@@ -3,9 +3,14 @@
 # structure (Python runner): no separate compile step for user agent code,
 # since tsx (esbuild-based) loads a user's graph.ts directly at runtime,
 # same "zero-build-step DX" as Python's importlib-based loading.
+# Runs as non-root (uid 65532); uses the local tsx binary (not npx) so
+# nothing needs to write an npm cache at runtime.
 
 FROM node:22-slim
 WORKDIR /app
+
+RUN groupadd --gid 65532 agentplane && \
+    useradd --uid 65532 --gid 65532 --create-home --home-dir /home/agentplane agentplane
 
 COPY typescript/agentplane-runner/package.json typescript/agentplane-runner/package-lock.json ./typescript/agentplane-runner/
 RUN cd typescript/agentplane-runner && npm ci
@@ -13,7 +18,12 @@ RUN cd typescript/agentplane-runner && npm ci
 COPY typescript/agentplane-runner/ ./typescript/agentplane-runner/
 COPY examples/ ./examples/
 
-WORKDIR /app/typescript/agentplane-runner
+RUN chown -R agentplane:agentplane /app /home/agentplane
 
-ENTRYPOINT ["npx", "tsx", "src/cli.ts"]
+WORKDIR /app/typescript/agentplane-runner
+ENV HOME=/home/agentplane
+
+USER agentplane
+
+ENTRYPOINT ["./node_modules/.bin/tsx", "src/cli.ts"]
 CMD ["--config", "/app/examples/echo_agent_ts/langgraph.json"]
