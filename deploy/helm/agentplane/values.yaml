@@ -121,6 +121,7 @@ config:
       ],
       "auth": {
         "type": "api_key",
+        "strict_permissions": true,
         "keys": {
           "${AGENTPLANE_API_KEY}": {
             "name": "operator",
