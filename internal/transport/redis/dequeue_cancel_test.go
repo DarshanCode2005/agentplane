@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	redistransport "github.com/sharanharsoor/agentplane/internal/transport/redis"
+	redistransport "github.com/getagentplane/agentplane/internal/transport/redis"
 )
 
 // TestDequeue_ContextCancelDetectedWithinBlockCap_NotFullTimeout proves the

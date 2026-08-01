@@ -52,9 +52,9 @@ import (
 
 	"github.com/go-sql-driver/mysql"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/state"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/state"
+	"github.com/getagentplane/agentplane/internal/tenant"
 )
 
 // mysqlDuplicateKeyError is MySQL's ER_DUP_ENTRY code (1062), the

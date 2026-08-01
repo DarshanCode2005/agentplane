@@ -5,8 +5,8 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/api"
-	"github.com/sharanharsoor/agentplane/internal/config"
+	"github.com/getagentplane/agentplane/internal/api"
+	"github.com/getagentplane/agentplane/internal/config"
 )
 
 // runTimeoutConfig is the resolved form of config.RunTimeoutEntry --

@@ -5,9 +5,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/sharanharsoor/agentplane/internal/state"
-	"github.com/sharanharsoor/agentplane/internal/state/conformance"
-	agentplaneMongo "github.com/sharanharsoor/agentplane/internal/state/mongo"
+	"github.com/getagentplane/agentplane/internal/state"
+	"github.com/getagentplane/agentplane/internal/state/conformance"
+	agentplaneMongo "github.com/getagentplane/agentplane/internal/state/mongo"
 )
 
 func TestMongoStore(t *testing.T) {

@@ -9,8 +9,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/state"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/state"
 )
 
 // POST /threads

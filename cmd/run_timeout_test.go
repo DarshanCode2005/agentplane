@@ -5,10 +5,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/api"
-	"github.com/sharanharsoor/agentplane/internal/models"
-	sqlitestore "github.com/sharanharsoor/agentplane/internal/state/sqlite"
-	"github.com/sharanharsoor/agentplane/internal/transport/inprocess"
+	"github.com/getagentplane/agentplane/internal/api"
+	"github.com/getagentplane/agentplane/internal/models"
+	sqlitestore "github.com/getagentplane/agentplane/internal/state/sqlite"
+	"github.com/getagentplane/agentplane/internal/transport/inprocess"
 )
 
 func TestInitRunTimeoutConfig_Unconfigured(t *testing.T) {

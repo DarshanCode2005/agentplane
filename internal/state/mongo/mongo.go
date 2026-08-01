@@ -50,9 +50,9 @@ import (
 	"go.mongodb.org/mongo-driver/v2/mongo"
 	"go.mongodb.org/mongo-driver/v2/mongo/options"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/state"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/state"
+	"github.com/getagentplane/agentplane/internal/tenant"
 )
 
 // Store implements state.Store with a MongoDB database.

@@ -8,7 +8,7 @@ import (
 
 	goredis "github.com/redis/go-redis/v9"
 
-	redistransport "github.com/sharanharsoor/agentplane/internal/transport/redis"
+	redistransport "github.com/getagentplane/agentplane/internal/transport/redis"
 )
 
 // Verifies CancelBus's cross-node claim the same way TestCrossNodeDelivery

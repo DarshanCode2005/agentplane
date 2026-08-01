@@ -30,9 +30,9 @@ import (
 	"github.com/google/uuid"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/sharanharsoor/agentplane/internal/auth"
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/tenant"
 )
 
 // mcpToolArgs is the generic input shape every AgentPlane-agent-as-MCP-tool

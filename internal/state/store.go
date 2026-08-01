@@ -12,7 +12,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/models"
 )
 
 // Store is the persistence interface for all control plane metadata.

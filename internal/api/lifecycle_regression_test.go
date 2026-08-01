@@ -11,13 +11,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/config"
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/state"
-	sqlitestore "github.com/sharanharsoor/agentplane/internal/state/sqlite"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	"github.com/sharanharsoor/agentplane/internal/transport/inprocess"
+	"github.com/getagentplane/agentplane/internal/config"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/state"
+	sqlitestore "github.com/getagentplane/agentplane/internal/state/sqlite"
+	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/transport/inprocess"
 )
 
 // failQueue always rejects Enqueue -- used to prove rollbackCreatedRun

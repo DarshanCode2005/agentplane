@@ -32,8 +32,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/tenant"
 )
 
 // pointNamespace is a fixed, arbitrary UUID used as the "namespace" for

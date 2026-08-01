@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/state"
-	agentplaneMongo "github.com/sharanharsoor/agentplane/internal/state/mongo"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/state"
+	agentplaneMongo "github.com/getagentplane/agentplane/internal/state/mongo"
 )
 
 // TestMongoStore_ConcurrentUpsertAgentDoesNotFailOrDuplicateVersion is a

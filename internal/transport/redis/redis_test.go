@@ -8,9 +8,9 @@ import (
 
 	goredis "github.com/redis/go-redis/v9"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	"github.com/sharanharsoor/agentplane/internal/transport/conformance"
-	redistransport "github.com/sharanharsoor/agentplane/internal/transport/redis"
+	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/transport/conformance"
+	redistransport "github.com/getagentplane/agentplane/internal/transport/redis"
 )
 
 func getRedisClient(t *testing.T) *goredis.Client {

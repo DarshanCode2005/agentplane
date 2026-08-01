@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
-	sqlitestore "github.com/sharanharsoor/agentplane/internal/state/sqlite"
+	"github.com/getagentplane/agentplane/internal/models"
+	sqlitestore "github.com/getagentplane/agentplane/internal/state/sqlite"
 )
 
 func writeLangGraphJSON(t *testing.T, dir string, content string) string {

@@ -14,14 +14,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/api"
-	"github.com/sharanharsoor/agentplane/internal/auth"
-	"github.com/sharanharsoor/agentplane/internal/connector"
-	"github.com/sharanharsoor/agentplane/internal/metrics"
-	"github.com/sharanharsoor/agentplane/internal/models"
-	sqlitestore "github.com/sharanharsoor/agentplane/internal/state/sqlite"
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	"github.com/sharanharsoor/agentplane/internal/transport/inprocess"
+	"github.com/getagentplane/agentplane/internal/api"
+	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/getagentplane/agentplane/internal/connector"
+	"github.com/getagentplane/agentplane/internal/metrics"
+	"github.com/getagentplane/agentplane/internal/models"
+	sqlitestore "github.com/getagentplane/agentplane/internal/state/sqlite"
+	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/transport/inprocess"
 )
 
 // testEnv bundles a running httptest.Server with all its deps.

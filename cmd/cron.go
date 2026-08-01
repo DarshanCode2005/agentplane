@@ -9,11 +9,11 @@ import (
 
 	cronlib "github.com/robfig/cron/v3"
 
-	"github.com/sharanharsoor/agentplane/internal/api"
-	"github.com/sharanharsoor/agentplane/internal/config"
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/state"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/api"
+	"github.com/getagentplane/agentplane/internal/config"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/state"
+	"github.com/getagentplane/agentplane/internal/tenant"
 )
 
 // bootstrapCronSchedules reads the "cron" section from every discovered

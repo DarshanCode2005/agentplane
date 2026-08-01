@@ -12,8 +12,8 @@ package ratelimit
 import (
 	"net/http"
 
-	"github.com/sharanharsoor/agentplane/internal/auth"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/getagentplane/agentplane/internal/tenant"
 )
 
 // Rule configures one token bucket: RPS is the sustained rate, Burst is the

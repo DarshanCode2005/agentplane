@@ -16,15 +16,15 @@ import (
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/sharanharsoor/agentplane/internal/auth"
-	"github.com/sharanharsoor/agentplane/internal/hooks"
-	"github.com/sharanharsoor/agentplane/internal/metrics"
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/ratelimit"
-	"github.com/sharanharsoor/agentplane/internal/state"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
-	"github.com/sharanharsoor/agentplane/internal/tracing"
-	"github.com/sharanharsoor/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/getagentplane/agentplane/internal/hooks"
+	"github.com/getagentplane/agentplane/internal/metrics"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/ratelimit"
+	"github.com/getagentplane/agentplane/internal/state"
+	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/tracing"
+	"github.com/getagentplane/agentplane/internal/transport"
 )
 
 // --- Shared run creation logic ---

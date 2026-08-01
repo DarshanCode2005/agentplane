@@ -11,8 +11,8 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/sharanharsoor/agentplane/internal/auth"
-	"github.com/sharanharsoor/agentplane/internal/connector"
+	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/getagentplane/agentplane/internal/connector"
 )
 
 // LangGraphConfig represents a parsed langgraph.json file.

@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	"github.com/sharanharsoor/agentplane/internal/transport/inprocess"
+	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/transport/inprocess"
 )
 
 func TestReclaimStale_ReenqueuesUnackedJob(t *testing.T) {

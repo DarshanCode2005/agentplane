@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/models"
 )
 
 // TS-009 regression test: the busy-check and the busy-write for concurrent

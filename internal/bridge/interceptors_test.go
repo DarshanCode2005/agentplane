@@ -13,9 +13,9 @@ import (
 	"google.golang.org/grpc/status"
 	"google.golang.org/grpc/test/bufconn"
 
-	"github.com/sharanharsoor/agentplane/internal/auth"
-	pb "github.com/sharanharsoor/agentplane/internal/bridge/runnerpb"
-	"github.com/sharanharsoor/agentplane/internal/transport/inprocess"
+	"github.com/getagentplane/agentplane/internal/auth"
+	pb "github.com/getagentplane/agentplane/internal/bridge/runnerpb"
+	"github.com/getagentplane/agentplane/internal/transport/inprocess"
 )
 
 func withEnv(t *testing.T, kv map[string]string) {

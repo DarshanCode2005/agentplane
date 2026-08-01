@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/metrics"
+	"github.com/getagentplane/agentplane/internal/metrics"
 )
 
 // EventType identifies which lifecycle moment fired a hook.

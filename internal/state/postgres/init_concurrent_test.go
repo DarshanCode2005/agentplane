@@ -8,7 +8,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/sharanharsoor/agentplane/internal/state/postgres"
+	"github.com/getagentplane/agentplane/internal/state/postgres"
 )
 
 // TestInit_ConcurrentFreshDatabase is a regression test for a real race

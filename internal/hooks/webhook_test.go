@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/models"
 )
 
 type fakeDeadLetterStore struct {

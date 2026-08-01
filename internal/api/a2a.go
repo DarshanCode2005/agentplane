@@ -50,10 +50,10 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/sharanharsoor/agentplane/internal/auth"
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
-	"github.com/sharanharsoor/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/transport"
 )
 
 // A2ARunRequest is the body for POST /internal/a2a/runs.

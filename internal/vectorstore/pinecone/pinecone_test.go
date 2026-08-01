@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/vectorstore"
-	"github.com/sharanharsoor/agentplane/internal/vectorstore/conformance"
-	"github.com/sharanharsoor/agentplane/internal/vectorstore/pinecone"
+	"github.com/getagentplane/agentplane/internal/vectorstore"
+	"github.com/getagentplane/agentplane/internal/vectorstore/conformance"
+	"github.com/getagentplane/agentplane/internal/vectorstore/pinecone"
 )
 
 const testDimensions = 3

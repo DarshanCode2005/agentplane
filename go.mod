@@ -1,4 +1,4 @@
-module github.com/sharanharsoor/agentplane
+module github.com/getagentplane/agentplane
 
 go 1.25.0
 

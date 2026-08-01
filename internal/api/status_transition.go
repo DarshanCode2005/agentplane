@@ -3,7 +3,7 @@ package api
 import (
 	"log/slog"
 
-	"github.com/sharanharsoor/agentplane/internal/metrics"
+	"github.com/getagentplane/agentplane/internal/metrics"
 )
 
 // tryStatusTransition runs a thread/run status side effect once, retries

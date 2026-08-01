@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/models"
 )
 
 // TestDispatchScheduledRun_UsesFixedThreadPerSchedule proves a

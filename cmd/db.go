@@ -7,9 +7,9 @@ import (
 	"log/slog"
 	"os"
 
-	mysqlstore "github.com/sharanharsoor/agentplane/internal/state/mysql"
-	pgstore "github.com/sharanharsoor/agentplane/internal/state/postgres"
-	sqlitestore "github.com/sharanharsoor/agentplane/internal/state/sqlite"
+	mysqlstore "github.com/getagentplane/agentplane/internal/state/mysql"
+	pgstore "github.com/getagentplane/agentplane/internal/state/postgres"
+	sqlitestore "github.com/getagentplane/agentplane/internal/state/sqlite"
 )
 
 func cmdDBUpgrade(args []string) {

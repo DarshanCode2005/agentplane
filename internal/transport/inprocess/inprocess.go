@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/transport"
 )
 
 type inflightEntry struct {

@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	redistransport "github.com/sharanharsoor/agentplane/internal/transport/redis"
+	"github.com/getagentplane/agentplane/internal/transport"
+	redistransport "github.com/getagentplane/agentplane/internal/transport/redis"
 )
 
 // This file exercises exactly the two failure modes found via live

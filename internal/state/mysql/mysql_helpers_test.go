@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/state/mysql"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/state/mysql"
 )
 
 // Shared test helpers for this package's supplementary (non-conformance)

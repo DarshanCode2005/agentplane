@@ -8,7 +8,7 @@ import (
 
 	goredis "github.com/redis/go-redis/v9"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/transport"
 )
 
 // reclaimLeaderKey is a cluster-wide Redis lock so only one control-plane

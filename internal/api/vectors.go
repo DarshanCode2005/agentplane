@@ -9,7 +9,7 @@ package api
 import (
 	"net/http"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/models"
 )
 
 // writeVectorStoreDisabled responds 501 (not 404) when no vector_store is

@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/sharanharsoor/agentplane/internal/auth"
+	"github.com/getagentplane/agentplane/internal/auth"
 )
 
 func withEnv(t *testing.T, kv map[string]string) {

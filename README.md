@@ -49,7 +49,7 @@ Runners own: graph execution. Your LangGraph agents run unchanged.
 ### 1. Build
 
 ```bash
-git clone https://github.com/sharanharsoor/agentplane && cd agentplane
+git clone https://github.com/getagentplane/agentplane && cd agentplane
 make build
 ```
 

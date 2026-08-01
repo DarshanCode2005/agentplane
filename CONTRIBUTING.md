@@ -11,7 +11,7 @@ AgentPlane is a Go control plane implementing the Agent Protocol spec, with Pyth
 ## Development setup
 
 ```bash
-git clone https://github.com/sharanharsoor/agentplane
+git clone https://github.com/getagentplane/agentplane
 cd agentplane
 make build
 ```

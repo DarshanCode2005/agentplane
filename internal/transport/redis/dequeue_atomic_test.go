@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	redistransport "github.com/sharanharsoor/agentplane/internal/transport/redis"
+	"github.com/getagentplane/agentplane/internal/transport"
+	redistransport "github.com/getagentplane/agentplane/internal/transport/redis"
 )
 
 // TestDequeue_PendingOrphanRecoveredByReclaim is the F-08 regression:

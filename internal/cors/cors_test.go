@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/sharanharsoor/agentplane/internal/cors"
+	"github.com/getagentplane/agentplane/internal/cors"
 )
 
 func TestMiddleware_DisabledIsNoop(t *testing.T) {

@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/api"
-	"github.com/sharanharsoor/agentplane/internal/config"
-	"github.com/sharanharsoor/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/api"
+	"github.com/getagentplane/agentplane/internal/config"
+	"github.com/getagentplane/agentplane/internal/models"
 )
 
 // TestAlias_RunCreationResolvesToRealTarget proves a run created

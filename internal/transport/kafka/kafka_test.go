@@ -10,9 +10,9 @@ import (
 
 	"github.com/segmentio/kafka-go"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	"github.com/sharanharsoor/agentplane/internal/transport/conformance"
-	kafkatransport "github.com/sharanharsoor/agentplane/internal/transport/kafka"
+	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/transport/conformance"
+	kafkatransport "github.com/getagentplane/agentplane/internal/transport/kafka"
 )
 
 // TestMain pays this package's own documented "very first consumer

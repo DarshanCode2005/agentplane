@@ -11,9 +11,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/sharanharsoor/agentplane/internal/models"
-	"github.com/sharanharsoor/agentplane/internal/tenant"
-	"github.com/sharanharsoor/agentplane/internal/vectorstore"
+	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/getagentplane/agentplane/internal/vectorstore"
 )
 
 // StoreFactory creates a fresh (or freshly-truncated) VectorStore for

@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	natstransport "github.com/sharanharsoor/agentplane/internal/transport/nats"
+	"github.com/getagentplane/agentplane/internal/transport"
+	natstransport "github.com/getagentplane/agentplane/internal/transport/nats"
 )
 
 // TestNATSQueue_AckFromDifferentConnectionThanDequeue is the NATS

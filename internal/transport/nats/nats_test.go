@@ -7,9 +7,9 @@ import (
 
 	"github.com/nats-io/nats.go"
 
-	"github.com/sharanharsoor/agentplane/internal/transport"
-	"github.com/sharanharsoor/agentplane/internal/transport/conformance"
-	natstransport "github.com/sharanharsoor/agentplane/internal/transport/nats"
+	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/getagentplane/agentplane/internal/transport/conformance"
+	natstransport "github.com/getagentplane/agentplane/internal/transport/nats"
 )
 
 func getNatsConn(t *testing.T) *nats.Conn {
