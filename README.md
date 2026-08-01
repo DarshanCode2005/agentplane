@@ -1219,7 +1219,8 @@ Honest gaps, not hidden ones:
 
 ## License
 
-AgentPlane is licensed under the [Business Source License 1.1](LICENSE). You
+AgentPlane is licensed under the [Business Source License 1.1](LICENSE).
+Licensor / copyright: **DarshanCode2005** (see `LICENSE` Parameters). You
 can use, modify, and self-host it (including in production, including
 commercially within your own org) free of charge. The one restriction:
 you may not offer AgentPlane itself as a hosted/managed service to third
