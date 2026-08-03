@@ -209,7 +209,7 @@ Distinct from crash reclaim (heartbeat lease): reclaim covers a **dead** runner;
 GET    /health                     Returns {"status": "ok"} (unconditional, kept for backward compat)
 GET    /livez                      Same as /health, under the Kubernetes-conventional name
 GET    /readyz                     Actually checks store + transport connectivity -- see below
-GET    /metrics                    Prometheus metrics (outside auth)
+GET    /metrics                    Prometheus metrics (outside client auth; optional AGENTPLANE_METRICS_TOKEN)
 ```
 
 Metrics exposed: `agentplane_http_requests_total`, `agentplane_http_request_duration_seconds`, `agentplane_runs_total`, `agentplane_run_duration_seconds`, `agentplane_active_runs`, `agentplane_queue_depth`, `agentplane_active_sse_connections`. HTTP path labels are normalized (UUIDs and resource IDs become `{id}`) to keep cardinality bounded.
