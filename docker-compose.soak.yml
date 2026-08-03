@@ -11,6 +11,8 @@ services:
     environment:
       LANGGRAPH_CONFIG: /app/examples/soak_multi/langgraph.json
       AGENTPLANE_PPROF: "1"
+      # Required alongside AGENTPLANE_PPROF=1 -- anonymous pprof is refused.
+      AGENTPLANE_PPROF_TOKEN: "soak-pprof-local-only"
       AGENTPLANE_ALLOW_INSECURE_SERVE: "1"
     volumes:
       - ./examples:/app/examples:ro
