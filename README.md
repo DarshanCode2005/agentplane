@@ -3,7 +3,7 @@
 **Self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) control plane.**  
 One Go binary. Framework-agnostic runners. Embedded Admin UI. Pluggable state & transport — Postgres + Redis for HA, with MySQL, MongoDB, NATS, Kafka, and more when you need them.
 
-**Website:** [getagentplane.github.io/agentplane](https://getagentplane.github.io/agentplane/) · **Release:** [v0.1.0](https://github.com/getagentplane/agentplane/releases/tag/v0.1.0) (preview)
+**Website:** [getagentplane.github.io/agentplane](https://getagentplane.github.io/agentplane/) · **Releases:** [GitHub Releases](https://github.com/getagentplane/agentplane/releases)
 
 [![CI](https://github.com/getagentplane/agentplane/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/getagentplane/agentplane/actions/workflows/ci.yml?query=branch%3Amain)
 [![Matrix](https://img.shields.io/badge/matrix-nightly-6F42C1)](https://github.com/getagentplane/agentplane/actions/workflows/matrix.yml)
@@ -11,6 +11,7 @@ One Go binary. Framework-agnostic runners. Embedded Admin UI. Pluggable state & 
 [![Go](https://img.shields.io/badge/Go-1.25+-00ADD8?logo=go&logoColor=white)](go.mod)
 [![PyPI](https://img.shields.io/pypi/v/agentplane-runner)](https://pypi.org/project/agentplane-runner/)
 [![npm](https://img.shields.io/npm/v/agentplane-runner)](https://www.npmjs.com/package/agentplane-runner)
+[![GHCR](https://img.shields.io/badge/GHCR-getagentplane%2Fagentplane-blue)](https://github.com/getagentplane/agentplane/pkgs/container/agentplane)
 [![Site](https://img.shields.io/badge/site-getagentplane.github.io-0c1210)](https://getagentplane.github.io/agentplane/)
 
 <p align="center">
@@ -133,17 +134,17 @@ Backend tiers and HA notes: [docs/architecture.md](docs/architecture.md).
 
 ## Quick start
 
-**Website:** [getagentplane.github.io/agentplane](https://getagentplane.github.io/agentplane/) · **Release:** [v0.1.0](https://github.com/getagentplane/agentplane/releases/tag/v0.1.0) (preview)
-
-### Install (preview 0.1.0)
+### Install
 
 | Piece | Command |
 |-------|---------|
-| Control plane (binary) | Download from [GitHub Releases](https://github.com/getagentplane/agentplane/releases) · or build from source below |
-| Control plane (Docker) | `docker pull ghcr.io/getagentplane/agentplane:0.1.0` |
-| Python runner | `pip install agentplane-runner==0.1.0` |
-| TypeScript runner | `npm install -g agentplane-runner@0.1.0` |
-| Helm | Chart in-repo [`deploy/helm/agentplane`](deploy/helm/agentplane) (images default to GHCR `0.1.0`) |
+| Control plane (binary) | Latest from [GitHub Releases](https://github.com/getagentplane/agentplane/releases) · or build from source below |
+| Control plane (Docker) | `docker pull ghcr.io/getagentplane/agentplane:latest` |
+| Python runner | `pip install agentplane-runner` · [PyPI](https://pypi.org/project/agentplane-runner/) |
+| TypeScript runner | `npm install -g agentplane-runner` · [npm](https://www.npmjs.com/package/agentplane-runner) |
+| Helm | Chart in-repo [`deploy/helm/agentplane`](deploy/helm/agentplane) (defaults to GHCR images) |
+
+Pin a release when you need reproducibility (`pip install agentplane-runner==…`, `npm install agentplane-runner@…`, `docker pull …:<tag>`). Badges above show the current published versions.
 
 ### From source
 
@@ -170,7 +171,7 @@ Health:      http://localhost:2026/health
 **2 — Runner**
 
 ```bash
-# published package
+# published package (Python)
 agentplane-runner --config examples/echo_agent/langgraph.json \
   --grpc-address 127.0.0.1:50051 --http-address http://127.0.0.1:2026
 
@@ -178,7 +179,7 @@ agentplane-runner --config examples/echo_agent/langgraph.json \
 PYTHONPATH=python python -m agentplane_runner --config examples/echo_agent/langgraph.json
 ```
 
-TypeScript / LangGraph.js: see [docs/runners.md](docs/runners.md).
+TypeScript / LangGraph.js: `npm install -g agentplane-runner` — see [docs/runners.md](docs/runners.md).
 
 **3 — Create a run**
 

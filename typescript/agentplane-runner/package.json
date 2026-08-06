@@ -1,7 +1,7 @@
 {
   "name": "agentplane-runner",
   "version": "0.1.0",
-  "description": "AgentPlane Runner Protocol SDK for TypeScript/LangGraph.js — connects to a AgentPlane control plane and executes LangGraph.js agents.",
+  "description": "TypeScript/LangGraph.js runner for AgentPlane — gRPC Agent Protocol worker with streaming, cancel, and optional Postgres checkpoints.",
   "type": "module",
   "bin": {
     "agentplane-runner": "dist/cli.js"
