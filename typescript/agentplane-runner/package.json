@@ -1,6 +1,6 @@
 {
   "name": "agentplane-runner",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "TypeScript/LangGraph.js runner for AgentPlane — gRPC Agent Protocol worker with streaming, cancel, and optional Postgres checkpoints.",
   "type": "module",
   "bin": {

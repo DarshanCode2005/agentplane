@@ -3,7 +3,10 @@
 **Self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) control plane.**  
 One Go binary. Framework-agnostic runners. Embedded Admin UI. Pluggable state & transport — Postgres + Redis for HA, with MySQL, MongoDB, NATS, Kafka, and more when you need them.
 
-**Website:** [getagentplane.github.io/agentplane](https://getagentplane.github.io/agentplane/) · **Releases:** [GitHub Releases](https://github.com/getagentplane/agentplane/releases)
+- Website: https://getagentplane.github.io/agentplane/
+- Releases / binaries: https://github.com/getagentplane/agentplane/releases
+- PyPI runner: https://pypi.org/project/agentplane-runner/
+- npm runner: https://www.npmjs.com/package/agentplane-runner
 
 [![CI](https://github.com/getagentplane/agentplane/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/getagentplane/agentplane/actions/workflows/ci.yml?query=branch%3Amain)
 [![Matrix](https://img.shields.io/badge/matrix-nightly-6F42C1)](https://github.com/getagentplane/agentplane/actions/workflows/matrix.yml)
