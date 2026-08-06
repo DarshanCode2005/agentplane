@@ -107,6 +107,7 @@ In a second terminal:
 
 ```bash
 cd agentplane
+# pip install agentplane-runner==0.1.0   # or from a clone:
 PYTHONPATH=python python -m agentplane_runner --config langgraph.json
 ```
 

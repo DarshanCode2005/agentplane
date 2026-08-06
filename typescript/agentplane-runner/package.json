@@ -1,13 +1,19 @@
 {
   "name": "agentplane-runner",
-  "version": "1.0.0",
-  "description": "AgentPlane Runner Protocol SDK for TypeScript/LangGraph.js -- connects to a AgentPlane control plane, executes LangGraph.js agents, and streams events back. TypeScript/Node equivalent of the Python runner (agentplane_runner), proving the Runner Protocol is genuinely language-agnostic.",
+  "version": "0.1.0",
+  "description": "AgentPlane Runner Protocol SDK for TypeScript/LangGraph.js — connects to a AgentPlane control plane and executes LangGraph.js agents.",
   "type": "module",
   "bin": {
     "agentplane-runner": "./dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "proto",
+    "LICENSE",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "prepublishOnly": "npm run build",
@@ -17,7 +23,22 @@
     "format": "prettier --write \"src/**/*.ts\"",
     "format:check": "prettier --check \"src/**/*.ts\""
   },
-  "license": "Apache-2.0",
+  "license": "BUSL-1.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getagentplane/agentplane.git",
+    "directory": "typescript/agentplane-runner"
+  },
+  "homepage": "https://getagentplane.github.io/agentplane/",
+  "bugs": {
+    "url": "https://github.com/getagentplane/agentplane/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@grpc/grpc-js": "^1.14.4",
     "@grpc/proto-loader": "^0.8.1",

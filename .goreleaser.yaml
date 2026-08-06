@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://goreleaser.com/static/schema.json
+version: 2
+
+project_name: agentplane
+
+before:
+  hooks:
+    - go mod tidy
+
+builds:
+  - id: agentplane
+    main: ./cmd/
+    binary: agentplane
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - linux
+      - darwin
+    goarch:
+      - amd64
+      - arm64
+    ldflags:
+      - -s -w
+      - -X main.Version={{.Version}}
+      - -X main.GitCommit={{.ShortCommit}}
+      - -X main.BuildTime={{.Date}}
+
+archives:
+  - id: default
+    formats: [tar.gz]
+    name_template: >-
+      {{ .ProjectName }}_
+      {{- .Version }}_
+      {{- title .Os }}_
+      {{- if eq .Arch "amd64" }}x86_64
+      {{- else if eq .Arch "386" }}i386
+      {{- else }}{{ .Arch }}{{ end }}
+    files:
+      - LICENSE
+      - README.md
+
+checksum:
+  name_template: checksums.txt
+
+changelog:
+  use: github
+  sort: asc
+  filters:
+    exclude:
+      - "^docs:"
+      - "^test:"
+      - "^ci:"
+
+release:
+  github:
+    owner: getagentplane
+    name: agentplane
+  name_template: "v{{.Version}}"
+  draft: false
+  prerelease: auto
+  extra_files:
+    - glob: ./spec/openapi.json
+    - glob: ./spec/openapi-admin.json
+    - glob: ./spec/openapi-internal.json
+  footer: |
+    ## Install
+
+    **Binary** — download an archive below, or:
+
+    ```bash
+    # example (linux amd64)
+    curl -fsSL -o agentplane.tgz \
+      https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Linux_x86_64.tar.gz
+    tar -xzf agentplane.tgz && sudo mv agentplane /usr/local/bin/
+    ```
+
+    **Docker**
+
+    ```bash
+    docker pull ghcr.io/getagentplane/agentplane:{{.Version}}
+    docker pull ghcr.io/getagentplane/agentplane-runner:{{.Version}}
+    ```
+
+    **Python / npm runners**
+
+    ```bash
+    pip install agentplane-runner=={{.Version}}
+    npm install -g agentplane-runner@{{.Version}}
+    ```
+
+    Site: https://getagentplane.github.io/agentplane/  
+    Limitations (release summary): https://github.com/getagentplane/agentplane/blob/main/docs/limitations.md

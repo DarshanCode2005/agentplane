@@ -2,6 +2,28 @@
 
 > Deep dive moved from the root README. For a 60-second overview see the [root README](../README.md).
 
+## Install (published packages)
+
+Preview **0.1.0** (see [`VERSION`](../VERSION)):
+
+```bash
+# Python — LangGraph runner (+ importable SDK)
+pip install agentplane-runner==0.1.0
+agentplane-runner --config path/to/langgraph.json \
+  --grpc-address 127.0.0.1:50051 \
+  --http-address http://127.0.0.1:2026
+
+# TypeScript — LangGraph.js runner
+npm install -g agentplane-runner@0.1.0
+agentplane-runner --config path/to/langgraph.json \
+  --grpc-address 127.0.0.1:50051 \
+  --http-address http://127.0.0.1:2026
+```
+
+From a clone (dev), `PYTHONPATH=python python -m agentplane_runner` and
+`npx tsx src/cli.ts` still work. Framework adapters under
+`python/adapters/` are not on PyPI yet — use `PYTHONPATH` as below.
+
 Two runner SDKs today, both implementing the exact same Runner Protocol against the exact same Go control plane -- proof that the protocol is actually language-agnostic, not just designed to look that way on paper:
 
 | | Python (`python/agentplane_runner/`) | TypeScript (`typescript/agentplane-runner/`) |
