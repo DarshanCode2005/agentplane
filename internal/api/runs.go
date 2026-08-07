@@ -21,6 +21,7 @@ import (
 	"github.com/getagentplane/agentplane/internal/hooks"
 	"github.com/getagentplane/agentplane/internal/metrics"
 	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/getagentplane/agentplane/internal/policy"
 	"github.com/getagentplane/agentplane/internal/ratelimit"
 	"github.com/getagentplane/agentplane/internal/state"
 	"github.com/getagentplane/agentplane/internal/tenant"
@@ -648,8 +649,13 @@ func (s *Server) createRunCtx(ctx context.Context, threadID string, req *models.
 	// This is a hint, not a hard gate — don't block run creation on failure.
 	if s.connectors != nil && len(assignment.ConnectorNeeds) > 0 {
 		sessions := make(map[string]interface{})
+		prewarmCtx := withPolicyAgent(ctx, req.AgentID, runID)
 		for _, name := range assignment.ConnectorNeeds {
-			sess, err := s.connectors.GetSession(ctx, name, nil)
+			if dec, deny := s.checkConnectorPolicy(prewarmCtx, policy.StageConnectorSession, name, ""); deny {
+				slog.Warn("connector pre-warm skipped by policy", "connector", name, "run_id", runID, "reason_code", dec.ReasonCode)
+				continue
+			}
+			sess, err := s.connectors.GetSession(prewarmCtx, name, nil)
 			if err != nil {
 				slog.Warn("connector pre-warm failed", "connector", name, "run_id", runID, "error", err)
 				continue
