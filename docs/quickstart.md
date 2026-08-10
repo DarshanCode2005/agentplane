@@ -1,6 +1,18 @@
 # Quickstart
 
-End-to-end walkthrough: build the control plane, run an agent, stream results via SDK.
+End-to-end walkthrough: build the control plane, run an agent, stream results via SDK. Short path: [root README](../README.md#quick-start).
+
+## Install (published artifacts)
+
+| Piece | Command |
+|-------|---------|
+| Control plane (binary) | Latest from [GitHub Releases](https://github.com/getagentplane/agentplane/releases) · or `make build` below |
+| Control plane (Docker) | `docker pull ghcr.io/getagentplane/agentplane:latest` |
+| Python runner | `pip install agentplane-runner` · [PyPI](https://pypi.org/project/agentplane-runner/) |
+| TypeScript runner | `npm install -g agentplane-runner` · [npm](https://www.npmjs.com/package/agentplane-runner) |
+| Helm | Chart in-repo [`deploy/helm/agentplane`](../deploy/helm/agentplane) (defaults to GHCR images) |
+
+Pin a release when you need reproducibility (`pip install agentplane-runner==…`, `npm install agentplane-runner@…`, `docker pull …:<tag>`). Binaries and GHCR images publish on `v*` tags via the Release workflow — not on every `main` push.
 
 ## Prerequisites
 
