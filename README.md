@@ -1,10 +1,10 @@
 # AgentPlane
 
-**AgentPlane is what LangSmith Deployments would be if it were open source, framework-agnostic, and shipped as one Go binary — and then some.**
+**AgentPlane is what LangSmith Deployments would be if it were open source, framework-agnostic, and shipped as one Go binary. And then some.**
 
-A self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) control plane you own — not a LangSmith API clone, not LangGraph-only. Pluggable runners (LangGraph, CrewAI, LlamaIndex, AutoGen, LangChain, LangGraph.js), agent-to-agent delegation, embedded Admin UI, and honest backend tiers beyond a single PG+Redis stack.
+A self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) control plane you own: not a LangSmith API clone, not LangGraph-only. Pluggable runners (LangGraph, CrewAI, LlamaIndex, AutoGen, LangChain, LangGraph.js), agent-to-agent delegation, embedded Admin UI, and honest backend tiers beyond a single PG+Redis stack.
 
-**On the plane, not only in the agent:** fail-closed connector grants, durable policy audit, connector HITL, kill/pause, and break-glass on SQL backends — with Admin pages for each. Prove the announce bar with `make smoke-governance`. Details: [Trust & governance](docs/trust-governance.md) · [Admin UI](docs/admin.md).
+**On the plane, not only in the agent:** fail-closed connector grants, durable policy audit, connector HITL, kill/pause, and break-glass on SQL backends, with Admin pages for each. Prove the announce bar with `make smoke-governance`. Details: [Trust & governance](docs/trust-governance.md) · [Admin UI](docs/admin.md).
 
 - Website: https://getagentplane.github.io/agentplane/
 - Releases / binaries: https://github.com/getagentplane/agentplane/releases
@@ -25,7 +25,7 @@ A self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) c
 </p>
 
 <p align="center">
-  <b>Admin UI</b> — ops + SQL governance (grants, HITL, kill, audit)<br/>
+  <b>Admin UI</b>: ops + SQL governance (grants, HITL, kill, audit)<br/>
   <code>http://localhost:2026/admin/</code> after <code>agentplane serve</code> or <code>agentplane dev</code>
 </p>
 
@@ -35,12 +35,12 @@ A self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) c
 
 | | |
 |---|---|
-| **Agent Protocol, in Go** | HTTP / SSE / WebSocket, auth, streaming, job dispatch, persistence, connectors — one static binary |
+| **Agent Protocol, in Go** | HTTP / SSE / WebSocket, auth, streaming, job dispatch, persistence, connectors. One static binary |
 | **Bring your framework** | LangGraph, CrewAI, LlamaIndex, AutoGen, LangChain, LangGraph.js over the same gRPC Runner Protocol |
-| **Agent-to-agent** | One agent calls another mid-run (`call_agent` / `callAgent`) — [docs/a2a.md](docs/a2a.md) |
-| **Ops without a second deploy** | React Admin UI embedded via `embed.FS` — no Node runtime for end users |
+| **Agent-to-agent** | One agent calls another mid-run (`call_agent` / `callAgent`). [docs/a2a.md](docs/a2a.md) |
+| **Ops without a second deploy** | React Admin UI embedded via `embed.FS`. No Node runtime for end users |
 | **Plane governance** | Run-bound connectors; grants, HITL, kill, break-glass, audit (SQL). [Trust & governance](docs/trust-governance.md) · `make smoke-governance` |
-| **Honest backends** | **Supported:** Postgres + Redis HA. Also wired: SQLite, MySQL, MongoDB, NATS, Kafka, vectors — [tiers](docs/architecture.md#backend-support-tiers) |
+| **Honest backends** | **Supported:** Postgres + Redis HA. Also wired: SQLite, MySQL, MongoDB, NATS, Kafka, vectors. [tiers](docs/architecture.md#backend-support-tiers) |
 
 ## Architecture
 
@@ -48,7 +48,7 @@ A self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) c
   <img src="docs/assets/ecosystem.png" alt="How AgentPlane fits together: clients to control plane to runners, with pluggable state, transport, and vector backends" width="920" />
 </p>
 
-<p align="center"><b>Catalog of parts</b> — Agent Protocol on top; Runner Protocol to workers; state / transport / vectors under the plane</p>
+<p align="center"><b>Catalog of parts</b>: Agent Protocol on top; Runner Protocol to workers; state / transport / vectors under the plane</p>
 
 ### One run on the HA profile
 
@@ -68,7 +68,7 @@ sequenceDiagram
   CP->>PG: persist thread + run
   CP->>RD: enqueue job
 
-  Note over CP,R: Runner Protocol (gRPC) — AgentPlane-defined
+  Note over CP,R: Runner Protocol (gRPC), AgentPlane-defined
   R->>CP: GetJob
   CP->>RD: dequeue
   CP-->>R: RunAssignment (graph_id, input, config…)
@@ -110,7 +110,7 @@ Protocol table, backend tiers, dual-mode notes: [docs/architecture.md](docs/arch
 ```bash
 git clone https://github.com/getagentplane/agentplane && cd agentplane && make build
 
-# terminal 1 — zero-deps (SQLite + in-memory)
+# terminal 1: zero-deps (SQLite + in-memory)
 ./agentplane dev --config examples/echo_agent/langgraph.json
 
 # terminal 2
@@ -147,7 +147,7 @@ Full targets, kind Helm smokes, matrix: [CONTRIBUTING.md](CONTRIBUTING.md) · [d
 ## License
 
 [Business Source License 1.1](LICENSE). Licensor: **DarshanCode2005**.  
-Use, modify, and self-host freely (including production). You may not offer AgentPlane as a hosted/managed service to third parties without a commercial license. Converts to Apache 2.0 four years after each release — see `LICENSE`.
+Use, modify, and self-host freely (including production). You may not offer AgentPlane as a hosted/managed service to third parties without a commercial license. Converts to Apache 2.0 four years after each release. See `LICENSE`.
 
 ## Contributing
 

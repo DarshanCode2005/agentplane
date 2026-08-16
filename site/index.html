@@ -3,43 +3,43 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AgentPlane — open, framework-agnostic agent control plane</title>
+    <title>AgentPlane: open, framework-agnostic agent control plane</title>
     <meta
       name="description"
-      content="Self-hosted Agent Protocol control plane: pluggable runners, embedded Admin (ops + SQL governance), connector grants, audit, and HITL — one Go binary (BUSL preview)."
+      content="Self-hosted Agent Protocol control plane: pluggable runners, embedded Admin (ops + SQL governance), connector grants, audit, and HITL. One Go binary (BUSL preview)."
     />
-    <meta name="theme-color" content="#050a0c" />
-    <meta property="og:title" content="AgentPlane — open, framework-agnostic agent control plane" />
+    <meta name="theme-color" content="#07090f" />
+    <meta property="og:title" content="AgentPlane: open, framework-agnostic agent control plane" />
     <meta
       property="og:description"
-      content="Self-hosted Agent Protocol control plane: any framework runner, Admin ops + governance, connector grants and audit — one Go binary."
+      content="Self-hosted Agent Protocol control plane: any framework runner, Admin ops + governance, connector grants and audit. One Go binary."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://getagentplane.github.io/agentplane/" />
     <meta property="og:image" content="https://getagentplane.github.io/agentplane/assets/ecosystem.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="AgentPlane — open, framework-agnostic agent control plane" />
+    <meta name="twitter:title" content="AgentPlane: open, framework-agnostic agent control plane" />
     <meta
       name="twitter:description"
-      content="Self-hosted Agent Protocol control plane: any framework runner, Admin ops + governance, connector grants and audit — one Go binary."
+      content="Self-hosted Agent Protocol control plane: any framework runner, Admin ops + governance, connector grants and audit. One Go binary."
     />
     <meta name="twitter:image" content="https://getagentplane.github.io/agentplane/assets/ecosystem.png" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050a0c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-size='14' font-weight='700' fill='%233ef0a8'%3ERK%3C/text%3E%3C/svg%3E" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307090f'/%3E%3Crect x='1' y='1' width='30' height='30' rx='7' fill='none' stroke='%23818cf8' stroke-width='1.5'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='ui-sans-serif,system-ui,sans-serif' font-size='11' font-weight='700' fill='%23c7d2fe'%3EAP%3C/text%3E%3C/svg%3E" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <style>
       :root {
-        --bg: #050a0c;
-        --ink: #f2faf6;
-        --muted: #8aa399;
-        --mint: #3ef0a8;
-        --mint-2: #1ec9ff;
-        --line: rgba(242, 250, 246, 0.12);
-        --glass: rgba(10, 22, 18, 0.55);
+        --bg: #07090f;
+        --ink: #eef0f7;
+        --muted: #8b90a5;
+        --accent: #818cf8;
+        --accent-2: #6366f1;
+        --line: rgba(238, 240, 247, 0.1);
+        --glass: rgba(12, 16, 28, 0.72);
       }
 
       * {
@@ -55,37 +55,31 @@
         min-height: 100%;
         color: var(--ink);
         background: var(--bg);
-        font-family: Outfit, sans-serif;
+        font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
         overflow-x: hidden;
       }
 
-      #stars {
+      .grid {
         position: fixed;
         inset: 0;
         z-index: 0;
         pointer-events: none;
+        background-image:
+          linear-gradient(rgba(129, 140, 248, 0.055) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(129, 140, 248, 0.055) 1px, transparent 1px);
+        background-size: 48px 48px;
+        mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 20%, transparent 75%);
       }
 
-      .aurora {
+      .glow {
         position: fixed;
         inset: -20% -10%;
         z-index: 0;
         pointer-events: none;
         background:
-          radial-gradient(ellipse 50% 40% at 70% 10%, rgba(62, 240, 168, 0.22), transparent 60%),
-          radial-gradient(ellipse 45% 35% at 15% 30%, rgba(30, 201, 255, 0.16), transparent 55%),
-          radial-gradient(ellipse 40% 30% at 50% 85%, rgba(62, 240, 168, 0.1), transparent 60%);
-        animation: aurora-drift 18s ease-in-out infinite alternate;
-        filter: blur(8px);
-      }
-
-      @keyframes aurora-drift {
-        from {
-          transform: translate3d(-2%, -1%, 0) scale(1);
-        }
-        to {
-          transform: translate3d(3%, 2%, 0) scale(1.06);
-        }
+          radial-gradient(ellipse 50% 40% at 72% 8%, rgba(99, 102, 241, 0.28), transparent 58%),
+          radial-gradient(ellipse 40% 32% at 12% 18%, rgba(129, 140, 248, 0.16), transparent 55%),
+          radial-gradient(ellipse 36% 28% at 50% 88%, rgba(99, 102, 241, 0.1), transparent 60%);
       }
 
       .shell {
@@ -103,20 +97,27 @@
       }
 
       .logo {
-        font-family: "JetBrains Mono", monospace;
-        font-weight: 600;
-        font-size: 0.95rem;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--ink);
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
         text-decoration: none;
+        color: var(--ink);
+        font-weight: 600;
+        letter-spacing: -0.02em;
       }
 
-      .logo span {
-        background: linear-gradient(120deg, var(--mint), var(--mint-2));
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
+      .mark {
+        display: grid;
+        place-items: center;
+        width: 1.85rem;
+        height: 1.85rem;
+        border-radius: 0.45rem;
+        border: 1px solid rgba(129, 140, 248, 0.55);
+        background: linear-gradient(165deg, rgba(99, 102, 241, 0.35), rgba(7, 9, 15, 0.9));
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 0.68rem;
+        font-weight: 600;
+        color: #c7d2fe;
       }
 
       .nav {
@@ -142,111 +143,92 @@
         align-items: center;
         justify-content: center;
         gap: 0.45rem;
-        padding: 0.8rem 1.2rem;
-        border-radius: 999px;
-        font-weight: 700;
-        font-size: 0.95rem;
+        padding: 0.75rem 1.15rem;
+        border-radius: 0.55rem;
+        font-weight: 600;
+        font-size: 0.94rem;
         text-decoration: none;
         border: 1px solid transparent;
         transition:
-          transform 0.2s,
-          box-shadow 0.2s,
+          background 0.2s,
           border-color 0.2s,
-          background 0.2s;
-      }
-
-      .btn:hover {
-        transform: translateY(-2px);
+          transform 0.2s;
       }
 
       .btn-primary {
-        color: #04110c;
-        background: linear-gradient(120deg, var(--mint), #7cffd0 45%, var(--mint-2));
-        box-shadow: 0 0 0 1px rgba(62, 240, 168, 0.25), 0 10px 40px rgba(62, 240, 168, 0.25);
+        color: #f8fafc;
+        background: linear-gradient(180deg, #818cf8, #6366f1);
+        box-shadow: 0 8px 28px rgba(99, 102, 241, 0.28);
       }
 
       .btn-primary:hover {
-        box-shadow: 0 0 0 1px rgba(62, 240, 168, 0.45), 0 14px 50px rgba(30, 201, 255, 0.28);
+        transform: translateY(-1px);
       }
 
       .btn-ghost {
         color: var(--ink);
         border-color: var(--line);
-        background: rgba(255, 255, 255, 0.03);
-        backdrop-filter: blur(8px);
+        background: rgba(238, 240, 247, 0.04);
       }
 
       .btn-ghost:hover {
-        border-color: rgba(62, 240, 168, 0.45);
+        border-color: rgba(129, 140, 248, 0.45);
       }
 
       .hero {
         max-width: 1180px;
         margin: 0 auto;
-        padding: 2.5rem 1.5rem 1rem;
-        min-height: calc(100vh - 4.5rem);
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
+        padding: 3.5rem 1.5rem 4rem;
       }
 
       .brand-mark {
-        font-family: "JetBrains Mono", monospace;
-        font-size: clamp(0.95rem, 2vw, 1.1rem);
-        letter-spacing: 0.28em;
-        text-transform: uppercase;
         margin: 0 0 1rem;
-        background: linear-gradient(120deg, var(--mint), var(--mint-2), var(--mint));
-        background-size: 200% auto;
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
-        animation: sheen 5s linear infinite;
-      }
-
-      @keyframes sheen {
-        to {
-          background-position: 200% center;
-        }
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 0.78rem;
+        font-weight: 500;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--accent);
       }
 
       .hero h1 {
-        margin: 0 0 1rem;
-        font-size: clamp(2.6rem, 7vw, 4.6rem);
-        line-height: 0.98;
+        margin: 0 0 1.1rem;
+        max-width: 16ch;
+        font-size: clamp(2.4rem, 6vw, 4.1rem);
+        line-height: 1.05;
         letter-spacing: -0.045em;
-        font-weight: 800;
-        max-width: 14ch;
+        font-weight: 700;
       }
 
       .hero h1 em {
         font-style: normal;
-        background: linear-gradient(120deg, #fff 20%, var(--mint) 55%, var(--mint-2));
+        background: linear-gradient(120deg, #c7d2fe, var(--accent));
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
       }
 
       .lede {
+        min-height: 3.4rem;
+        max-width: 40rem;
         margin: 0 0 1.75rem;
-        max-width: 34rem;
-        font-size: 1.15rem;
-        line-height: 1.55;
         color: var(--muted);
+        font-size: 1.12rem;
+        line-height: 1.55;
       }
 
       .lede .typed::after {
         content: "";
         display: inline-block;
-        width: 0.55ch;
+        width: 0.55rem;
         height: 1.05em;
-        margin-left: 0.15em;
-        vertical-align: -0.12em;
-        background: var(--mint);
-        animation: blink 0.9s steps(1) infinite;
+        margin-left: 0.15rem;
+        vertical-align: -0.15em;
+        background: var(--accent);
+        animation: caret 0.9s steps(1) infinite;
       }
 
-      @keyframes blink {
+      @keyframes caret {
         50% {
           opacity: 0;
         }
@@ -255,99 +237,52 @@
       .cta {
         display: flex;
         flex-wrap: wrap;
-        gap: 0.8rem;
-        margin-bottom: 2.5rem;
+        gap: 0.7rem;
       }
 
       .hero-visual {
-        position: relative;
-        border-radius: 1.1rem;
+        margin-top: 2.5rem;
+        border-radius: 1rem;
+        border: 1px solid var(--line);
+        background: var(--glass);
+        backdrop-filter: blur(16px);
         overflow: hidden;
-        border: 1px solid rgba(62, 240, 168, 0.28);
-        box-shadow:
-          0 0 0 1px rgba(255, 255, 255, 0.04) inset,
-          0 30px 80px rgba(0, 0, 0, 0.55),
-          0 0 80px rgba(62, 240, 168, 0.12);
-        animation: float-in 1s ease both;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
       }
 
-      .hero-visual::before {
-        content: "";
-        position: absolute;
-        inset: -2px;
-        border-radius: inherit;
-        background: linear-gradient(120deg, transparent, rgba(62, 240, 168, 0.55), rgba(30, 201, 255, 0.45), transparent);
-        background-size: 200% 200%;
-        z-index: 0;
-        animation: border-run 6s linear infinite;
-        opacity: 0.7;
-        pointer-events: none;
+      .hero-visual .chrome {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.7rem 1rem;
+        border-bottom: 1px solid var(--line);
       }
 
-      @keyframes border-run {
-        to {
-          background-position: 200% 0;
-        }
-      }
-
-      @keyframes float-in {
-        from {
-          opacity: 0;
-          transform: translateY(24px) scale(0.985);
-        }
-        to {
-          opacity: 1;
-          transform: none;
-        }
+      .hero-visual .chrome i {
+        width: 0.5rem;
+        height: 0.5rem;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.16);
       }
 
       .hero-visual img {
         display: block;
         width: 100%;
         height: auto;
-        position: relative;
-        z-index: 1;
-        background: #0b1411;
-      }
-
-      .hero-visual .chrome {
-        position: absolute;
-        z-index: 2;
-        top: 0.7rem;
-        left: 0.85rem;
-        display: flex;
-        gap: 0.35rem;
-      }
-
-      .hero-visual .chrome i {
-        width: 0.55rem;
-        height: 0.55rem;
-        border-radius: 50%;
-        background: rgba(255, 255, 255, 0.18);
-      }
-
-      .hero-visual .chrome i:nth-child(1) {
-        background: #ff5f57;
-      }
-      .hero-visual .chrome i:nth-child(2) {
-        background: #febc2e;
-      }
-      .hero-visual .chrome i:nth-child(3) {
-        background: #28c840;
       }
 
       section {
         max-width: 1180px;
         margin: 0 auto;
-        padding: 4.5rem 1.5rem;
+        padding: 4rem 1.5rem;
       }
 
       .section-kicker {
-        font-family: "JetBrains Mono", monospace;
-        font-size: 0.8rem;
-        letter-spacing: 0.14em;
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 0.78rem;
+        letter-spacing: 0.08em;
         text-transform: uppercase;
-        color: var(--mint);
+        color: var(--accent);
         margin: 0 0 0.75rem;
       }
 
@@ -355,7 +290,7 @@
         margin: 0 0 0.75rem;
         font-size: clamp(1.8rem, 4vw, 2.6rem);
         letter-spacing: -0.03em;
-        font-weight: 800;
+        font-weight: 700;
       }
 
       .section-copy {
@@ -364,6 +299,12 @@
         color: var(--muted);
         font-size: 1.05rem;
         line-height: 1.55;
+      }
+
+      .section-copy code {
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 0.9em;
+        color: #c7d2fe;
       }
 
       .reveal {
@@ -380,7 +321,7 @@
       }
 
       .eco {
-        border-radius: 1.1rem;
+        border-radius: 1rem;
         border: 1px solid var(--line);
         background: var(--glass);
         backdrop-filter: blur(12px);
@@ -392,7 +333,7 @@
         display: block;
         width: 100%;
         height: auto;
-        border-radius: 0.7rem;
+        border-radius: 0.55rem;
       }
 
       .pill-row {
@@ -402,36 +343,24 @@
       }
 
       .pill {
-        font-family: "JetBrains Mono", monospace;
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
         font-size: 0.78rem;
         padding: 0.45rem 0.75rem;
-        border-radius: 999px;
-        border: 1px solid rgba(62, 240, 168, 0.28);
-        background: rgba(62, 240, 168, 0.06);
-        color: #d7ffe9;
-        transition:
-          transform 0.2s,
-          border-color 0.2s,
-          background 0.2s,
-          box-shadow 0.2s;
+        border-radius: 0.4rem;
+        border: 1px solid rgba(129, 140, 248, 0.28);
+        background: rgba(99, 102, 241, 0.08);
+        color: #dbe0ff;
       }
 
-      .pill:hover {
-        transform: translateY(-2px);
-        border-color: rgba(30, 201, 255, 0.55);
-        background: rgba(30, 201, 255, 0.1);
-        box-shadow: 0 0 24px rgba(30, 201, 255, 0.18);
-      }
-
-      .pill.cyan {
-        border-color: rgba(30, 201, 255, 0.3);
-        background: rgba(30, 201, 255, 0.07);
+      .pill.alt {
+        border-color: rgba(238, 240, 247, 0.12);
+        background: rgba(238, 240, 247, 0.04);
       }
 
       .terminal {
-        border-radius: 1rem;
+        border-radius: 0.85rem;
         border: 1px solid var(--line);
-        background: linear-gradient(180deg, rgba(12, 24, 20, 0.95), rgba(6, 12, 10, 0.98));
+        background: linear-gradient(180deg, rgba(14, 18, 32, 0.96), rgba(7, 9, 15, 0.98));
         box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
         overflow: hidden;
       }
@@ -443,7 +372,7 @@
         padding: 0.75rem 1rem;
         border-bottom: 1px solid var(--line);
         color: var(--muted);
-        font-family: "JetBrains Mono", monospace;
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
         font-size: 0.75rem;
       }
 
@@ -457,9 +386,11 @@
       .terminal .bar i:nth-child(1) {
         background: #ff5f57;
       }
+
       .terminal .bar i:nth-child(2) {
         background: #febc2e;
       }
+
       .terminal .bar i:nth-child(3) {
         background: #28c840;
       }
@@ -467,20 +398,20 @@
       .terminal pre {
         margin: 0;
         padding: 1.15rem 1.2rem 1.35rem;
-        font-family: "JetBrains Mono", monospace;
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
         font-size: 0.86rem;
         line-height: 1.65;
-        color: #c9f5df;
+        color: #cdd3ee;
         white-space: pre-wrap;
         overflow-x: auto;
       }
 
       .terminal .cmt {
-        color: #5f7a6d;
+        color: #5d6480;
       }
 
       .terminal .cmd {
-        color: var(--mint);
+        color: var(--accent);
       }
 
       footer {
@@ -503,7 +434,7 @@
       }
 
       footer a:hover {
-        color: var(--mint);
+        color: var(--accent);
       }
 
       footer .links {
@@ -517,7 +448,6 @@
           display: none;
         }
         .hero {
-          min-height: auto;
           padding-top: 1.5rem;
         }
         .hero h1 {
@@ -526,12 +456,8 @@
       }
 
       @media (prefers-reduced-motion: reduce) {
-        .aurora,
-        .brand-mark,
-        .hero-visual,
-        .hero-visual::before,
         .lede .typed::after {
-          animation: none !important;
+          animation: none;
         }
         .reveal {
           opacity: 1;
@@ -542,12 +468,12 @@
     </style>
   </head>
   <body>
-    <canvas id="stars" aria-hidden="true"></canvas>
-    <div class="aurora" aria-hidden="true"></div>
+    <div class="grid" aria-hidden="true"></div>
+    <div class="glow" aria-hidden="true"></div>
 
     <div class="shell">
       <header>
-        <a class="logo" href="./">~/ <span>agentplane</span></a>
+        <a class="logo" href="./"><span class="mark">AP</span> AgentPlane</a>
         <nav class="nav">
           <a class="hide-sm" href="#stack">Stack</a>
           <a class="hide-sm" href="#governance">Governance</a>
@@ -559,13 +485,13 @@
 
       <main>
         <section class="hero">
-          <p class="brand-mark">AgentPlane</p>
+          <p class="brand-mark">Agent control plane</p>
           <h1>Open, framework-agnostic <em>agent control plane</em></h1>
           <p class="lede">
             <span class="typed" id="typed"></span>
           </p>
           <div class="cta">
-            <a class="btn btn-primary" href="https://github.com/getagentplane/agentplane">Star on GitHub →</a>
+            <a class="btn btn-primary" href="https://github.com/getagentplane/agentplane">Star on GitHub</a>
             <a class="btn btn-ghost" href="#start">Get running in minutes</a>
           </div>
           <div class="hero-visual">
@@ -580,55 +506,55 @@
         </section>
 
         <section id="stack" class="reveal">
-          <p class="section-kicker">$ cat frameworks.json</p>
+          <p class="section-kicker">Frameworks</p>
           <h2>Bring your framework. Same control plane.</h2>
           <p class="section-copy">
-            LangGraph, CrewAI, LlamaIndex, AutoGen, LangChain, and LangGraph.js — one gRPC Runner Protocol,
+            LangGraph, CrewAI, LlamaIndex, AutoGen, LangChain, and LangGraph.js: one gRPC Runner Protocol,
             one Go binary, embedded Admin UI. No second deploy for ops.
           </p>
           <div class="pill-row">
             <span class="pill">LangGraph</span>
-            <span class="pill cyan">CrewAI</span>
+            <span class="pill alt">CrewAI</span>
             <span class="pill">LlamaIndex</span>
-            <span class="pill cyan">AutoGen</span>
+            <span class="pill alt">AutoGen</span>
             <span class="pill">LangChain</span>
-            <span class="pill cyan">LangGraph.js</span>
+            <span class="pill alt">LangGraph.js</span>
             <span class="pill">Postgres + Redis HA</span>
-            <span class="pill cyan">SSE · WebSocket · gRPC</span>
+            <span class="pill alt">SSE · WebSocket · gRPC</span>
             <span class="pill">Agent-to-agent</span>
-            <span class="pill cyan">OTel</span>
+            <span class="pill alt">OTel</span>
             <span class="pill">Admin grants · HITL · kill · audit</span>
-            <span class="pill cyan">pgvector · Qdrant · Pinecone</span>
+            <span class="pill alt">pgvector · Qdrant · Pinecone</span>
           </div>
         </section>
 
         <section id="governance" class="reveal">
-          <p class="section-kicker">$ cat policy.json</p>
+          <p class="section-kicker">Governance</p>
           <h2>Govern the plane, not only the prompt.</h2>
           <p class="section-copy">
             Fail-closed connector grants, durable policy audit, connector HITL, kill/pause, break-glass, and
-            mandatory HITL on SQL backends — with Admin pages for each. Run-bound so tenant comes from the
+            mandatory HITL on SQL backends, with Admin pages for each. Run-bound so tenant comes from the
             assignment, not a forged header. Laptop proof:
-            <code style="color: var(--mint)">make smoke-governance</code>. Not Mongo governance parity, not
+            <code>make smoke-governance</code>. Not Mongo governance parity, not
             in-graph tool sandboxing, not FinOps dashboards, not a paid cloud soak.
           </p>
           <div class="pill-row">
             <span class="pill">Run-binding</span>
-            <span class="pill cyan">Grants</span>
+            <span class="pill alt">Grants</span>
             <span class="pill">Mandatory HITL</span>
-            <span class="pill cyan">Pending HITL</span>
+            <span class="pill alt">Pending HITL</span>
             <span class="pill">Kill</span>
-            <span class="pill cyan">Break-glass</span>
+            <span class="pill alt">Break-glass</span>
             <span class="pill">Audit</span>
-            <span class="pill cyan">Postgres Supported</span>
+            <span class="pill alt">Postgres Supported</span>
           </div>
         </section>
 
         <section id="architecture" class="reveal">
           <p class="section-kicker">Architecture</p>
-          <h2>Clients → control plane → runners</h2>
+          <h2>Clients to control plane to runners</h2>
           <p class="section-copy">
-            Pluggable state, transport, and vectors under an honest tier model — Supported for Postgres + Redis,
+            Pluggable state, transport, and vectors under an honest tier model. Supported for Postgres + Redis;
             Compatible for the rest. Kubernetes packaging is Compatible until a real-cloud soak.
           </p>
           <div class="eco">
@@ -648,12 +574,12 @@
             Install the latest runners and control plane, then open Admin at localhost:2026/admin/.
           </p>
           <div class="terminal">
-            <div class="bar"><i></i><i></i><i></i> ~/agentplane</div>
+            <div class="bar"><i></i><i></i><i></i> agentplane</div>
             <pre><span class="cmt"># runners (latest from PyPI / npm)</span>
 <span class="cmd">pip install</span> agentplane-runner
 <span class="cmd">npm install -g</span> agentplane-runner
 
-<span class="cmt"># control plane — Docker or GitHub Release binary</span>
+<span class="cmt"># control plane: Docker or GitHub Release binary</span>
 <span class="cmd">docker pull</span> ghcr.io/getagentplane/agentplane:latest
 
 <span class="cmt"># from source</span>
@@ -687,8 +613,8 @@
     <script>
       (function () {
         const phrases = [
-          "LangSmith-style — then more: any framework, your backends, one Go binary.",
-          "Admin governance: grants, HITL, kill, break-glass, audit — on the plane.",
+          "LangSmith-style, then more: any framework, your backends, one Go binary.",
+          "Admin governance: grants, HITL, kill, break-glass, audit, on the plane.",
           "Agent Protocol API. Pluggable runners. Agent-to-agent. Embedded Admin.",
           "Postgres + Redis HA (Compose soak); Kubernetes packaging stays Compatible.",
         ];
@@ -735,63 +661,6 @@
           { threshold: 0.15 },
         );
         reveals.forEach((n) => io.observe(n));
-
-        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        const canvas = document.getElementById("stars");
-        const ctx = canvas.getContext("2d");
-        let stars, raf;
-
-        function resize() {
-          canvas.width = window.innerWidth * devicePixelRatio;
-          canvas.height = window.innerHeight * devicePixelRatio;
-          canvas.style.width = window.innerWidth + "px";
-          canvas.style.height = window.innerHeight + "px";
-          ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
-          stars = Array.from({ length: Math.min(140, Math.floor(window.innerWidth / 10)) }, () => ({
-            x: Math.random() * window.innerWidth,
-            y: Math.random() * window.innerHeight,
-            r: Math.random() * 1.4 + 0.2,
-            a: Math.random() * 0.6 + 0.15,
-            v: Math.random() * 0.25 + 0.05,
-          }));
-        }
-
-        function paint(animate) {
-          ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-          for (const s of stars) {
-            if (animate) {
-              s.y += s.v;
-              if (s.y > window.innerHeight) {
-                s.y = 0;
-                s.x = Math.random() * window.innerWidth;
-              }
-            }
-            ctx.beginPath();
-            ctx.fillStyle = `rgba(180, 255, 220, ${s.a})`;
-            ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-            ctx.fill();
-          }
-        }
-
-        function draw() {
-          paint(true);
-          raf = requestAnimationFrame(draw);
-        }
-
-        resize();
-        if (reduce) {
-          paint(false);
-        } else {
-          draw();
-          document.addEventListener("visibilitychange", () => {
-            if (document.hidden) cancelAnimationFrame(raf);
-            else draw();
-          });
-        }
-        window.addEventListener("resize", () => {
-          resize();
-          if (reduce) paint(false);
-        });
       })();
     </script>
   </body>

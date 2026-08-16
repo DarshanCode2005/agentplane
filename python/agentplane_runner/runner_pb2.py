@@ -24,34 +24,34 @@ _sym_db = _symbol_database.Default()
 
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x0crunner.proto\x12\x11agentplane.runner.v0\"=\n\rGetJobRequest\x12\x13\n\x0brunner_kind\x18\x01 \x01(\t\x12\x17\n\x0ftimeout_seconds\x18\x02 \x01(\x05\":\n\x0eGetJobResponse\x12\x0f\n\x07has_job\x18\x01 \x01(\x08\x12\x17\n\x0f\x61ssignment_json\x18\x02 \x01(\t\"G\n\rRunEventProto\x12\x0e\n\x06run_id\x18\x01 \x01(\t\x12\x12\n\nevent_json\x18\x02 \x01(\t\x12\x12\n\ngeneration\x18\x03 \x01(\x03\"\"\n\x14StreamEventsResponse\x12\n\n\x02ok\x18\x01 \x01(\x08\"`\n\x13ReportStatusRequest\x12\x0e\n\x06run_id\x18\x01 \x01(\t\x12\x0e\n\x06status\x18\x02 \x01(\t\x12\x15\n\rerror_message\x18\x03 \x01(\t\x12\x12\n\ngeneration\x18\x04 \x01(\x03\"6\n\x14ReportStatusResponse\x12\n\n\x02ok\x18\x01 \x01(\x08\x12\x12\n\nsuperseded\x18\x02 \x01(\x08\"*\n\x13WatchCancelsRequest\x12\x13\n\x0brunner_kind\x18\x01 \x01(\t\"\x1e\n\x0c\x43\x61ncelSignal\x12\x0e\n\x06run_id\x18\x01 \x01(\t\"6\n\x10HeartbeatRequest\x12\x0e\n\x06run_id\x18\x01 \x01(\t\x12\x12\n\ngeneration\x18\x02 \x01(\x03\"3\n\x11HeartbeatResponse\x12\n\n\x02ok\x18\x01 \x01(\x08\x12\x12\n\nsuperseded\x18\x02 \x01(\x08\x32\xcf\x03\n\rRunnerService\x12M\n\x06GetJob\x12 .agentplane.runner.v0.GetJobRequest\x1a!.agentplane.runner.v0.GetJobResponse\x12[\n\x0cStreamEvents\x12 .agentplane.runner.v0.RunEventProto\x1a\'.agentplane.runner.v0.StreamEventsResponse(\x01\x12_\n\x0cReportStatus\x12&.agentplane.runner.v0.ReportStatusRequest\x1a\'.agentplane.runner.v0.ReportStatusResponse\x12Y\n\x0cWatchCancels\x12&.agentplane.runner.v0.WatchCancelsRequest\x1a\x1f.agentplane.runner.v0.CancelSignal0\x01\x12V\n\tHeartbeat\x12#.agentplane.runner.v0.HeartbeatRequest\x1a$.agentplane.runner.v0.HeartbeatResponseB8Z6github.com/getagentplane/agentplane/internal/bridge/runnerpbb\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x0crunner.proto\x12\x14\x61gentplane.runner.v0\"=\n\rGetJobRequest\x12\x13\n\x0brunner_kind\x18\x01 \x01(\t\x12\x17\n\x0ftimeout_seconds\x18\x02 \x01(\x05\":\n\x0eGetJobResponse\x12\x0f\n\x07has_job\x18\x01 \x01(\x08\x12\x17\n\x0f\x61ssignment_json\x18\x02 \x01(\t\"G\n\rRunEventProto\x12\x0e\n\x06run_id\x18\x01 \x01(\t\x12\x12\n\nevent_json\x18\x02 \x01(\t\x12\x12\n\ngeneration\x18\x03 \x01(\x03\"\"\n\x14StreamEventsResponse\x12\n\n\x02ok\x18\x01 \x01(\x08\"`\n\x13ReportStatusRequest\x12\x0e\n\x06run_id\x18\x01 \x01(\t\x12\x0e\n\x06status\x18\x02 \x01(\t\x12\x15\n\rerror_message\x18\x03 \x01(\t\x12\x12\n\ngeneration\x18\x04 \x01(\x03\"6\n\x14ReportStatusResponse\x12\n\n\x02ok\x18\x01 \x01(\x08\x12\x12\n\nsuperseded\x18\x02 \x01(\x08\"*\n\x13WatchCancelsRequest\x12\x13\n\x0brunner_kind\x18\x01 \x01(\t\"\x1e\n\x0c\x43\x61ncelSignal\x12\x0e\n\x06run_id\x18\x01 \x01(\t\"6\n\x10HeartbeatRequest\x12\x0e\n\x06run_id\x18\x01 \x01(\t\x12\x12\n\ngeneration\x18\x02 \x01(\x03\"3\n\x11HeartbeatResponse\x12\n\n\x02ok\x18\x01 \x01(\x08\x12\x12\n\nsuperseded\x18\x02 \x01(\x08\x32\xed\x03\n\rRunnerService\x12S\n\x06GetJob\x12#.agentplane.runner.v0.GetJobRequest\x1a$.agentplane.runner.v0.GetJobResponse\x12\x61\n\x0cStreamEvents\x12#.agentplane.runner.v0.RunEventProto\x1a*.agentplane.runner.v0.StreamEventsResponse(\x01\x12\x65\n\x0cReportStatus\x12).agentplane.runner.v0.ReportStatusRequest\x1a*.agentplane.runner.v0.ReportStatusResponse\x12_\n\x0cWatchCancels\x12).agentplane.runner.v0.WatchCancelsRequest\x1a\".agentplane.runner.v0.CancelSignal0\x01\x12\\\n\tHeartbeat\x12&.agentplane.runner.v0.HeartbeatRequest\x1a\'.agentplane.runner.v0.HeartbeatResponseB>Z<github.com/getagentplane/agentplane/internal/bridge/runnerpbb\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)
 _builder.BuildTopDescriptorsAndMessages(DESCRIPTOR, 'runner_pb2', _globals)
 if not _descriptor._USE_C_DESCRIPTORS:
   _globals['DESCRIPTOR']._loaded_options = None
-  _globals['DESCRIPTOR']._serialized_options = b'Z6github.com/getagentplane/agentplane/internal/bridge/runnerpb'
-  _globals['_GETJOBREQUEST']._serialized_start=35
-  _globals['_GETJOBREQUEST']._serialized_end=96
-  _globals['_GETJOBRESPONSE']._serialized_start=98
-  _globals['_GETJOBRESPONSE']._serialized_end=156
-  _globals['_RUNEVENTPROTO']._serialized_start=158
-  _globals['_RUNEVENTPROTO']._serialized_end=229
-  _globals['_STREAMEVENTSRESPONSE']._serialized_start=231
-  _globals['_STREAMEVENTSRESPONSE']._serialized_end=265
-  _globals['_REPORTSTATUSREQUEST']._serialized_start=267
-  _globals['_REPORTSTATUSREQUEST']._serialized_end=363
-  _globals['_REPORTSTATUSRESPONSE']._serialized_start=365
-  _globals['_REPORTSTATUSRESPONSE']._serialized_end=419
-  _globals['_WATCHCANCELSREQUEST']._serialized_start=421
-  _globals['_WATCHCANCELSREQUEST']._serialized_end=463
-  _globals['_CANCELSIGNAL']._serialized_start=465
-  _globals['_CANCELSIGNAL']._serialized_end=495
-  _globals['_HEARTBEATREQUEST']._serialized_start=497
-  _globals['_HEARTBEATREQUEST']._serialized_end=551
-  _globals['_HEARTBEATRESPONSE']._serialized_start=553
-  _globals['_HEARTBEATRESPONSE']._serialized_end=604
-  _globals['_RUNNERSERVICE']._serialized_start=607
-  _globals['_RUNNERSERVICE']._serialized_end=1070
+  _globals['DESCRIPTOR']._serialized_options = b'Z<github.com/getagentplane/agentplane/internal/bridge/runnerpb'
+  _globals['_GETJOBREQUEST']._serialized_start=38
+  _globals['_GETJOBREQUEST']._serialized_end=99
+  _globals['_GETJOBRESPONSE']._serialized_start=101
+  _globals['_GETJOBRESPONSE']._serialized_end=159
+  _globals['_RUNEVENTPROTO']._serialized_start=161
+  _globals['_RUNEVENTPROTO']._serialized_end=232
+  _globals['_STREAMEVENTSRESPONSE']._serialized_start=234
+  _globals['_STREAMEVENTSRESPONSE']._serialized_end=268
+  _globals['_REPORTSTATUSREQUEST']._serialized_start=270
+  _globals['_REPORTSTATUSREQUEST']._serialized_end=366
+  _globals['_REPORTSTATUSRESPONSE']._serialized_start=368
+  _globals['_REPORTSTATUSRESPONSE']._serialized_end=422
+  _globals['_WATCHCANCELSREQUEST']._serialized_start=424
+  _globals['_WATCHCANCELSREQUEST']._serialized_end=466
+  _globals['_CANCELSIGNAL']._serialized_start=468
+  _globals['_CANCELSIGNAL']._serialized_end=498
+  _globals['_HEARTBEATREQUEST']._serialized_start=500
+  _globals['_HEARTBEATREQUEST']._serialized_end=554
+  _globals['_HEARTBEATRESPONSE']._serialized_start=556
+  _globals['_HEARTBEATRESPONSE']._serialized_end=607
+  _globals['_RUNNERSERVICE']._serialized_start=610
+  _globals['_RUNNERSERVICE']._serialized_end=1103
 # @@protoc_insertion_point(module_scope)
