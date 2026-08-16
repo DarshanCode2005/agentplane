@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/getagentplane/agentplane/internal/tenant"
-	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/transport"
 )
 
 // Headers runners must send on run-bound /internal/* proxy paths so the

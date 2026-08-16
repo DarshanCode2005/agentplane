@@ -8,7 +8,7 @@ import (
 
 	goredis "github.com/redis/go-redis/v9"
 
-	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/DarshanCode2005/agentplane/internal/transport"
 )
 
 // Internal test (same package, not redistransport_test) so it can inspect

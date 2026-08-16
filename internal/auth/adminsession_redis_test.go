@@ -8,7 +8,7 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
 )
 
 func redisClientOrSkip(t *testing.T) *redis.Client {

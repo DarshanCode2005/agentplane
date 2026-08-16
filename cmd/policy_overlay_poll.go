@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/api"
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/api"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // policyOverlayPollInterval matches cron's tick cadence: grant changes are

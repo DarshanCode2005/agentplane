@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/auth"
-	"github.com/getagentplane/agentplane/internal/connector"
-	"github.com/getagentplane/agentplane/internal/transport/inprocess"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/connector"
+	"github.com/DarshanCode2005/agentplane/internal/transport/inprocess"
 )
 
 func TestConnectorSession_MintAndRequire(t *testing.T) {

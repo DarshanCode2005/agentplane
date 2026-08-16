@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // RunnerTokens implements two-tier runner authentication:

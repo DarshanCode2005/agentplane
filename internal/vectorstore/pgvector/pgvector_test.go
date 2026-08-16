@@ -7,9 +7,9 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/getagentplane/agentplane/internal/vectorstore"
-	"github.com/getagentplane/agentplane/internal/vectorstore/conformance"
-	"github.com/getagentplane/agentplane/internal/vectorstore/pgvector"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/conformance"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/pgvector"
 )
 
 const testDimensions = 3

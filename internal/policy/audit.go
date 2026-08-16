@@ -8,8 +8,8 @@ import (
 
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // AuditStore is the narrow write path for policy decisions. Implemented

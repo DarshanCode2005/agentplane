@@ -2,9 +2,8 @@
 
 Version lives in [`VERSION`](../VERSION). Keep Python (`pyproject.toml` /
 `__version__`), npm (`package.json`), Helm `appVersion`, and the git tag
-`v$VERSION` in sync. **Public install docs stay unpinned** (`pip install
-agentplane-runner`, `npm install -g agentplane-runner`, `docker pull …:latest`) so
-README/site do not need edits on every bump — badges show the current version.
+`v$VERSION` in sync. README/site currently install from this clone.
+PyPI (`agentplane-runner`) and npm are unpublished until tokens/OIDC are set.
 
 ## What a tag publishes
 
@@ -13,7 +12,7 @@ Pushing `v*` runs [`.github/workflows/release.yml`](../.github/workflows/release
 | Artifact | Destination | Requires |
 |----------|-------------|----------|
 | `agentplane` binaries + checksums + OpenAPI JSON | GitHub Release | `GITHUB_TOKEN` (automatic) |
-| Control-plane + runner images (`:<version>` and `:latest`) | `ghcr.io/getagentplane/*` | `packages: write` (automatic) |
+| Control-plane + runner images (`:<version>` and `:latest`) | `ghcr.io/darshancode2005/*` | `packages: write` (automatic) |
 | `agentplane-runner` wheel | PyPI | repo secret **`PYPI_API_TOKEN`** |
 | `agentplane-runner` npm package | npmjs.com | **Trusted Publisher (OIDC)** preferred; else **`NPM_TOKEN`** |
 
@@ -42,7 +41,7 @@ Repo secret `PYPI_API_TOKEN` (project-scoped token for `agentplane-runner` after
 Passkey / WebAuthn accounts cannot use `--otp=` in CI. After the package exists:
 
 1. https://www.npmjs.com/package/agentplane-runner → **Settings** → **Trusted Publisher**
-2. GitHub Actions: org `getagentplane`, repo `agentplane`, workflow filename `release.yml`, allow `npm publish`
+2. GitHub Actions: org `DarshanCode2005`, repo `agentplane`, workflow filename `release.yml`, allow `npm publish`
 3. Future tags publish via OIDC (`id-token: write` in the Release workflow)
 
 **First-ever publish** (or emergency): on your laptop, `npm login` then

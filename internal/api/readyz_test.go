@@ -8,8 +8,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/state"
-	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/DarshanCode2005/agentplane/internal/state"
+	"github.com/DarshanCode2005/agentplane/internal/transport"
 )
 
 // TestHandleLivez_AlwaysReadyRegardlessOfDependencyHealth proves /livez

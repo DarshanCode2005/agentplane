@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
 )
 
 func TestCanRunAgent(t *testing.T) {

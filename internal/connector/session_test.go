@@ -8,7 +8,7 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/getagentplane/agentplane/internal/connector"
+	"github.com/DarshanCode2005/agentplane/internal/connector"
 )
 
 func TestMemoryConnectorSession_CreateGetDelete(t *testing.T) {

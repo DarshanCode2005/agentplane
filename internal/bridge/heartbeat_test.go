@@ -10,9 +10,9 @@ import (
 
 	"google.golang.org/grpc"
 
-	pb "github.com/getagentplane/agentplane/internal/bridge/runnerpb"
-	"github.com/getagentplane/agentplane/internal/transport"
-	"github.com/getagentplane/agentplane/internal/transport/inprocess"
+	pb "github.com/DarshanCode2005/agentplane/internal/bridge/runnerpb"
+	"github.com/DarshanCode2005/agentplane/internal/transport"
+	"github.com/DarshanCode2005/agentplane/internal/transport/inprocess"
 )
 
 // fakeStreamEventsServer is a minimal fake for the generated

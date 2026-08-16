@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/state"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/state"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // Tenant-isolation cases genuinely NOT covered by the shared

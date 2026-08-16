@@ -4,10 +4,10 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/pagecursor"
-	"github.com/getagentplane/agentplane/internal/policy"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/pagecursor"
+	"github.com/DarshanCode2005/agentplane/internal/policy"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // pendingActionStore is the SQL Admin + one-shot capability surface.

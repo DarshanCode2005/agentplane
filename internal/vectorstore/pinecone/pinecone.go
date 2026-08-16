@@ -49,8 +49,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // Store implements vectorstore.VectorStore against a Pinecone index.

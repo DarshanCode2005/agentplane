@@ -8,11 +8,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/tenant"
-	"github.com/getagentplane/agentplane/internal/vectorstore"
-	"github.com/getagentplane/agentplane/internal/vectorstore/conformance"
-	"github.com/getagentplane/agentplane/internal/vectorstore/weaviate"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/conformance"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/weaviate"
 )
 
 const testDimensions = 3

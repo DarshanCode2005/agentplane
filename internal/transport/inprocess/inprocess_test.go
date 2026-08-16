@@ -3,9 +3,9 @@ package inprocess_test
 import (
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/transport"
-	"github.com/getagentplane/agentplane/internal/transport/conformance"
-	"github.com/getagentplane/agentplane/internal/transport/inprocess"
+	"github.com/DarshanCode2005/agentplane/internal/transport"
+	"github.com/DarshanCode2005/agentplane/internal/transport/conformance"
+	"github.com/DarshanCode2005/agentplane/internal/transport/inprocess"
 )
 
 func TestInMemoryJobQueue(t *testing.T) {

@@ -26,7 +26,7 @@ Governance-preview cut: plane policy + Admin governance on SQL backends, announc
 - Mongo is not equal for durable governance (audit / grants / pending → `501` / fail-closed).
 - Limitations: [`docs/limitations.md`](docs/limitations.md)
 
-[0.2.0]: https://github.com/getagentplane/agentplane/releases/tag/v0.2.0
+[0.2.0]: https://github.com/DarshanCode2005/agentplane/releases/tag/v0.2.0
 
 ## [0.1.1] — 2026-08-06
 
@@ -35,7 +35,7 @@ Governance-preview cut: plane policy + Admin governance on SQL backends, announc
 - GitHub Release notes lead with download links (assets still listed by GitHub below)
 - Helm default image tags use `:latest` for floating pulls
 
-[0.1.1]: https://github.com/getagentplane/agentplane/releases/tag/v0.1.1
+[0.1.1]: https://github.com/DarshanCode2005/agentplane/releases/tag/v0.1.1
 
 ## [0.1.0] — 2026-08-06
 
@@ -43,7 +43,7 @@ First public preview release of AgentPlane.
 
 ### Added
 - Go control-plane binaries via GitHub Releases (linux/darwin, amd64/arm64)
-- Container images on GHCR: `ghcr.io/getagentplane/agentplane`, `agentplane-runner`, `agentplane-runner-ts`
+- Container images on GHCR: `ghcr.io/darshancode2005/agentplane`, `agentplane-runner`, `agentplane-runner-ts`
 - PyPI package `agentplane-runner` (Python LangGraph runner)
 - npm package `agentplane-runner` (TypeScript / LangGraph.js runner)
 - OpenAPI specs attached to the GitHub Release
@@ -52,6 +52,6 @@ First public preview release of AgentPlane.
 ### Notes
 - Preview quality: use the Supported profile (Postgres + Redis + auth) for anything serious.
 - Honest gaps: [docs/limitations.md](./docs/limitations.md) release summary.
-- Site: https://getagentplane.github.io/agentplane/
+- Site: https://DarshanCode2005.github.io/agentplane/
 
-[0.1.0]: https://github.com/getagentplane/agentplane/releases/tag/v0.1.0
+[0.1.0]: https://github.com/DarshanCode2005/agentplane/releases/tag/v0.1.0

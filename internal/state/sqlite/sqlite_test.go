@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/state"
-	"github.com/getagentplane/agentplane/internal/state/conformance"
-	"github.com/getagentplane/agentplane/internal/state/sqlite"
+	"github.com/DarshanCode2005/agentplane/internal/state"
+	"github.com/DarshanCode2005/agentplane/internal/state/conformance"
+	"github.com/DarshanCode2005/agentplane/internal/state/sqlite"
 )
 
 func TestSQLiteStore(t *testing.T) {

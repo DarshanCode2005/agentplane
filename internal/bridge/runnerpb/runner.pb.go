@@ -618,7 +618,7 @@ const file_runner_proto_rawDesc = "" +
 	"\fStreamEvents\x12#.agentplane.runner.v0.RunEventProto\x1a*.agentplane.runner.v0.StreamEventsResponse(\x01\x12e\n" +
 	"\fReportStatus\x12).agentplane.runner.v0.ReportStatusRequest\x1a*.agentplane.runner.v0.ReportStatusResponse\x12_\n" +
 	"\fWatchCancels\x12).agentplane.runner.v0.WatchCancelsRequest\x1a\".agentplane.runner.v0.CancelSignal0\x01\x12\\\n" +
-	"\tHeartbeat\x12&.agentplane.runner.v0.HeartbeatRequest\x1a'.agentplane.runner.v0.HeartbeatResponseB>Z<github.com/getagentplane/agentplane/internal/bridge/runnerpbb\x06proto3"
+	"\tHeartbeat\x12&.agentplane.runner.v0.HeartbeatRequest\x1a'.agentplane.runner.v0.HeartbeatResponseB@Z>github.com/DarshanCode2005/agentplane/internal/bridge/runnerpbb\x06proto3"
 
 var (
 	file_runner_proto_rawDescOnce sync.Once

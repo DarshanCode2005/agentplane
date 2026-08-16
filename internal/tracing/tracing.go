@@ -29,7 +29,7 @@ import (
 	"go.opentelemetry.io/otel/trace"
 )
 
-const tracerName = "github.com/getagentplane/agentplane"
+const tracerName = "github.com/DarshanCode2005/agentplane"
 
 // Init configures the global TracerProvider from standard OTEL_* env vars.
 // Returns a shutdown func to flush/close on exit (always non-nil, always

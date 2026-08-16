@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/api"
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/api"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 func upsertA2AAgent(t *testing.T, env *testEnv, ctx context.Context, agentID string) {

@@ -14,9 +14,9 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/test/bufconn"
 
-	"github.com/getagentplane/agentplane/internal/auth"
-	pb "github.com/getagentplane/agentplane/internal/bridge/runnerpb"
-	"github.com/getagentplane/agentplane/internal/transport/inprocess"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
+	pb "github.com/DarshanCode2005/agentplane/internal/bridge/runnerpb"
+	"github.com/DarshanCode2005/agentplane/internal/transport/inprocess"
 )
 
 func TestGRPCOtel_GetJobEmitsServerSpan(t *testing.T) {

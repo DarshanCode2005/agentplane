@@ -2,17 +2,17 @@
 
 End-to-end walkthrough: build the control plane, run an agent, stream results via SDK. Short path: [root README](../README.md#quick-start).
 
-## Install (published artifacts)
+## Install (from this repo)
 
 | Piece | Command |
 |-------|---------|
-| Control plane (binary) | Latest from [GitHub Releases](https://github.com/getagentplane/agentplane/releases) · or `make build` below |
-| Control plane (Docker) | `docker pull ghcr.io/getagentplane/agentplane:latest` |
-| Python runner | `pip install agentplane-runner` · [PyPI](https://pypi.org/project/agentplane-runner/) |
-| TypeScript runner | `npm install -g agentplane-runner` · [npm](https://www.npmjs.com/package/agentplane-runner) |
-| Helm | Chart in-repo [`deploy/helm/agentplane`](../deploy/helm/agentplane) (defaults to GHCR images) |
+| Control plane (binary) | [GitHub Releases](https://github.com/DarshanCode2005/agentplane/releases) or `make build` below |
+| Control plane (Docker) | After a `v*` tag: `docker pull ghcr.io/darshancode2005/agentplane:latest` |
+| Python runner | `pip install -e python/` from this clone |
+| TypeScript runner | `npm ci && npm run build` in `typescript/agentplane-runner/` |
+| Helm | Chart in-repo [`deploy/helm/agentplane`](../deploy/helm/agentplane) |
 
-Pin a release when you need reproducibility (`pip install agentplane-runner==…`, `npm install agentplane-runner@…`, `docker pull …:<tag>`). Binaries and GHCR images publish on `v*` tags via the Release workflow — not on every `main` push.
+Binaries and GHCR images publish on `v*` tags via the Release workflow, not on every `main` push. PyPI and npm packages are not published yet.
 
 ## Prerequisites
 
@@ -26,7 +26,7 @@ Pin a release when you need reproducibility (`pip install agentplane-runner==…
 ## 1. Clone and Build
 
 ```bash
-git clone https://github.com/getagentplane/agentplane
+git clone https://github.com/DarshanCode2005/agentplane
 cd agentplane
 make build
 ```
@@ -120,11 +120,6 @@ In a second terminal:
 ```bash
 cd agentplane
 
-# Option A: from PyPI
-pip install agentplane-runner
-agentplane-runner --config langgraph.json
-
-# Option B: from this clone (editable install, picks up local changes)
 pip install -e python/
 python -m agentplane_runner --config langgraph.json
 ```

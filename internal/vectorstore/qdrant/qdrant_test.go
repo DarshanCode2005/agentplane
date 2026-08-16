@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/vectorstore"
-	"github.com/getagentplane/agentplane/internal/vectorstore/conformance"
-	"github.com/getagentplane/agentplane/internal/vectorstore/qdrant"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/conformance"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/qdrant"
 )
 
 const testDimensions = 3

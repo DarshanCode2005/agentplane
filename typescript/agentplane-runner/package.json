@@ -26,12 +26,12 @@
   "license": "BUSL-1.1",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/getagentplane/agentplane.git",
+    "url": "git+https://github.com/DarshanCode2005/agentplane.git",
     "directory": "typescript/agentplane-runner"
   },
-  "homepage": "https://getagentplane.github.io/agentplane/",
+  "homepage": "https://DarshanCode2005.github.io/agentplane/",
   "bugs": {
-    "url": "https://github.com/getagentplane/agentplane/issues"
+    "url": "https://github.com/DarshanCode2005/agentplane/issues"
   },
   "publishConfig": {
     "access": "public"

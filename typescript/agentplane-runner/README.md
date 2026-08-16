@@ -1,32 +1,30 @@
 # agentplane-runner
 
-**TypeScript / LangGraph.js runner for [AgentPlane](https://github.com/getagentplane/agentplane)** — the
+**TypeScript / LangGraph.js runner for [AgentPlane](https://github.com/DarshanCode2005/agentplane)** — the
 self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) control plane.
 
-Same Runner Protocol as the [Python package on PyPI](https://pypi.org/project/agentplane-runner/):
+Same Runner Protocol as the [Python runner](https://github.com/DarshanCode2005/agentplane/tree/main/python):
 connect over gRPC, load graphs from `langgraph.json`, stream events and cancels,
 optional Postgres checkpoints. `runner_kind`: `typescript-langgraphjs`.
 
 | | |
 |---|---|
-| **Install** | `npm install -g agentplane-runner` |
+| **Install** | `npm ci && npm run build` in this directory |
 | **CLI** | `agentplane-runner` |
-| **Control plane** | [GitHub Releases](https://github.com/getagentplane/agentplane/releases) · `ghcr.io/getagentplane/agentplane` |
-| **Docs** | [Runners](https://github.com/getagentplane/agentplane/blob/main/docs/runners.md) · [Site](https://getagentplane.github.io/agentplane/) |
+| **Control plane** | [GitHub Releases](https://github.com/DarshanCode2005/agentplane/releases) · `ghcr.io/darshancode2005/agentplane` |
+| **Docs** | [Runners](https://github.com/DarshanCode2005/agentplane/blob/main/docs/runners.md) · [Site](https://DarshanCode2005.github.io/agentplane/) |
 | **License** | [BUSL-1.1](./LICENSE) |
 
 ## Quick start
 
 ```bash
-npm install -g agentplane-runner
+npm ci && npm run build
 
-agentplane-runner \
+npx agentplane-runner \
   --config path/to/langgraph.json \
   --grpc-address 127.0.0.1:50051 \
   --http-address http://127.0.0.1:2026
 ```
-
-From a clone: `npm ci && npm run build` then `npx agentplane-runner --config …`.
 
 | Variable | Purpose |
 |----------|---------|
@@ -44,8 +42,8 @@ From a clone: `npm ci && npm run build` then `npx agentplane-runner --config …
 
 ## Links
 
-- Homepage: https://getagentplane.github.io/agentplane/
-- Source: https://github.com/getagentplane/agentplane/tree/main/typescript/agentplane-runner
-- Python twin: https://pypi.org/project/agentplane-runner/
-- Changelog: https://github.com/getagentplane/agentplane/blob/main/CHANGELOG.md
-- Limitations: https://github.com/getagentplane/agentplane/blob/main/docs/limitations.md
+- Homepage: https://DarshanCode2005.github.io/agentplane/
+- Source: https://github.com/DarshanCode2005/agentplane/tree/main/typescript/agentplane-runner
+- Python twin: https://github.com/DarshanCode2005/agentplane/tree/main/python
+- Changelog: https://github.com/DarshanCode2005/agentplane/blob/main/CHANGELOG.md
+- Limitations: https://github.com/DarshanCode2005/agentplane/blob/main/docs/limitations.md

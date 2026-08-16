@@ -34,11 +34,11 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://getagentplane.github.io/agentplane/"
-Repository = "https://github.com/getagentplane/agentplane"
-Documentation = "https://github.com/getagentplane/agentplane/tree/main/docs"
-Changelog = "https://github.com/getagentplane/agentplane/blob/main/CHANGELOG.md"
-Issues = "https://github.com/getagentplane/agentplane/issues"
+Homepage = "https://DarshanCode2005.github.io/agentplane/"
+Repository = "https://github.com/DarshanCode2005/agentplane"
+Documentation = "https://github.com/DarshanCode2005/agentplane/tree/main/docs"
+Changelog = "https://github.com/DarshanCode2005/agentplane/blob/main/CHANGELOG.md"
+Issues = "https://github.com/DarshanCode2005/agentplane/issues"
 
 [project.scripts]
 agentplane-runner = "agentplane_runner.worker:main"

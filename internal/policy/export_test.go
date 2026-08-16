@@ -10,7 +10,7 @@ import (
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 	"go.opentelemetry.io/otel/sdk/trace/tracetest"
 
-	"github.com/getagentplane/agentplane/internal/policy"
+	"github.com/DarshanCode2005/agentplane/internal/policy"
 )
 
 type spyExporter struct {

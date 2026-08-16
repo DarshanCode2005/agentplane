@@ -5,9 +5,9 @@ import (
 	"os"
 	"testing"
 
-	mysqlstore "github.com/getagentplane/agentplane/internal/state/mysql"
-	pgstore "github.com/getagentplane/agentplane/internal/state/postgres"
-	sqlitestore "github.com/getagentplane/agentplane/internal/state/sqlite"
+	mysqlstore "github.com/DarshanCode2005/agentplane/internal/state/mysql"
+	pgstore "github.com/DarshanCode2005/agentplane/internal/state/postgres"
+	sqlitestore "github.com/DarshanCode2005/agentplane/internal/state/sqlite"
 )
 
 // initStore calls os.Exit(1) on a connection failure, so these tests

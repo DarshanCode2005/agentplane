@@ -17,8 +17,8 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/getagentplane/agentplane/internal/auth"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // Header names injected into proxied requests. Custom apps SHOULD treat

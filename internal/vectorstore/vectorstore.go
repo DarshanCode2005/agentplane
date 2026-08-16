@@ -11,7 +11,7 @@ package vectorstore
 import (
 	"context"
 
-	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/models"
 )
 
 // VectorStore is the persistence + similarity-search interface every

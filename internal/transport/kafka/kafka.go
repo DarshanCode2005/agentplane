@@ -83,7 +83,7 @@ import (
 
 	"github.com/segmentio/kafka-go"
 
-	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/DarshanCode2005/agentplane/internal/transport"
 )
 
 const defaultNamespace = "rk"

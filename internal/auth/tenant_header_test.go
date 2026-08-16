@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/auth"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 func TestMiddleware_InternalPathHonorsTenantHeader(t *testing.T) {

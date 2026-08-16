@@ -1,4 +1,4 @@
-module github.com/getagentplane/agentplane
+module github.com/DarshanCode2005/agentplane
 
 go 1.25.12
 

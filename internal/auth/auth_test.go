@@ -14,7 +14,7 @@ import (
 
 	"github.com/golang-jwt/jwt/v5"
 
-	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
 )
 
 // ============================================================================

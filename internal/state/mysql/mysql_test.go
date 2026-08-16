@@ -5,9 +5,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/state"
-	"github.com/getagentplane/agentplane/internal/state/conformance"
-	"github.com/getagentplane/agentplane/internal/state/mysql"
+	"github.com/DarshanCode2005/agentplane/internal/state"
+	"github.com/DarshanCode2005/agentplane/internal/state/conformance"
+	"github.com/DarshanCode2005/agentplane/internal/state/mysql"
 )
 
 // TestMySQLStore runs the full shared conformance suite (internal/state/

@@ -11,7 +11,7 @@ import (
 	"math/rand"
 	"sort"
 
-	"github.com/getagentplane/agentplane/internal/config"
+	"github.com/DarshanCode2005/agentplane/internal/config"
 )
 
 // AliasResolver picks a real agent_id for a configured alias name,

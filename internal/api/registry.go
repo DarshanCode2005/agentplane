@@ -14,7 +14,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/models"
 )
 
 // PUT /registry/entries/{name} -- publish a new entry or a new version

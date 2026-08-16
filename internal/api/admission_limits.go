@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/state"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/state"
 )
 
 // AdmissionLimits is the runtime occupancy/quota config (values <= 0 =

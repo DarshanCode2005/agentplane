@@ -6,19 +6,15 @@ A self-hosted [Agent Protocol](https://github.com/langchain-ai/agent-protocol) c
 
 **On the plane, not only in the agent:** fail-closed connector grants, durable policy audit, connector HITL, kill/pause, and break-glass on SQL backends, with Admin pages for each. Prove the announce bar with `make smoke-governance`. Details: [Trust & governance](docs/trust-governance.md) · [Admin UI](docs/admin.md).
 
-- Website: https://getagentplane.github.io/agentplane/
-- Releases / binaries: https://github.com/getagentplane/agentplane/releases
-- PyPI runner: https://pypi.org/project/agentplane-runner/
-- npm runner: https://www.npmjs.com/package/agentplane-runner
+- Website: https://darshancode2005.github.io/agentplane/
+- Source: https://github.com/DarshanCode2005/agentplane
+- Releases / binaries: https://github.com/DarshanCode2005/agentplane/releases
 
-[![CI](https://github.com/getagentplane/agentplane/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/getagentplane/agentplane/actions/workflows/ci.yml?query=branch%3Amain)
-[![Matrix](https://img.shields.io/badge/matrix-nightly-6F42C1)](https://github.com/getagentplane/agentplane/actions/workflows/matrix.yml)
+[![CI](https://github.com/DarshanCode2005/agentplane/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DarshanCode2005/agentplane/actions/workflows/ci.yml?query=branch%3Amain)
+[![Matrix](https://img.shields.io/badge/matrix-nightly-6F42C1)](https://github.com/DarshanCode2005/agentplane/actions/workflows/matrix.yml)
 [![License: BUSL-1.1](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/Go-1.25+-00ADD8?logo=go&logoColor=white)](go.mod)
-[![PyPI](https://img.shields.io/pypi/v/agentplane-runner)](https://pypi.org/project/agentplane-runner/)
-[![npm](https://img.shields.io/npm/v/agentplane-runner)](https://www.npmjs.com/package/agentplane-runner)
-[![GHCR](https://img.shields.io/badge/GHCR-getagentplane%2Fagentplane-blue)](https://github.com/getagentplane/agentplane/pkgs/container/agentplane)
-[![Site](https://img.shields.io/badge/site-getagentplane.github.io-0c1210)](https://getagentplane.github.io/agentplane/)
+[![Site](https://img.shields.io/badge/site-darshancode2005.github.io-0c1210)](https://darshancode2005.github.io/agentplane/)
 
 <p align="center">
   <img src="docs/assets/admin-walkthrough.gif" alt="AgentPlane Admin UI walkthrough" width="920" />
@@ -102,19 +98,19 @@ Protocol table, backend tiers, dual-mode notes: [docs/architecture.md](docs/arch
 
 | Piece | Get it |
 |-------|--------|
-| Control plane | [GitHub Releases](https://github.com/getagentplane/agentplane/releases) · `docker pull ghcr.io/getagentplane/agentplane:latest` · or `make build` |
-| Python runner | `pip install agentplane-runner` |
-| TypeScript runner | `npm install -g agentplane-runner` |
+| Control plane | [GitHub Releases](https://github.com/DarshanCode2005/agentplane/releases) or `make build` |
+| Python runner | `pip install -e python/` from this clone |
+| TypeScript runner | `npm ci && npm run build` in `typescript/agentplane-runner/` |
 | Helm | [`deploy/helm/agentplane`](deploy/helm/agentplane) |
 
 ```bash
-git clone https://github.com/getagentplane/agentplane && cd agentplane && make build
+git clone https://github.com/DarshanCode2005/agentplane && cd agentplane && make build
 
 # terminal 1: zero-deps (SQLite + in-memory)
 ./agentplane dev --config examples/echo_agent/langgraph.json
 
 # terminal 2
-pip install agentplane-runner
+pip install -e python/
 agentplane-runner --config examples/echo_agent/langgraph.json \
   --grpc-address 127.0.0.1:50051 --http-address http://127.0.0.1:2026
 ```

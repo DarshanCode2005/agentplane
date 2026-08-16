@@ -7,7 +7,7 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	dto "github.com/prometheus/client_model/go"
 
-	"github.com/getagentplane/agentplane/internal/metrics"
+	"github.com/DarshanCode2005/agentplane/internal/metrics"
 )
 
 func counterValue(t *testing.T, op string) float64 {

@@ -12,7 +12,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/hooks"
+	"github.com/DarshanCode2005/agentplane/internal/hooks"
 )
 
 // WebhookConfig is the sync policy webhook (WebhookGate-shaped, not

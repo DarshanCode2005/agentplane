@@ -7,8 +7,8 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/auth"
-	"github.com/getagentplane/agentplane/internal/customroutes"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/customroutes"
 )
 
 // TestCustomRoutes_ProxiesAndStripsPrefix proves /custom/* is forwarded to

@@ -3,7 +3,7 @@ package api_test
 import (
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/ratelimit"
+	"github.com/DarshanCode2005/agentplane/internal/ratelimit"
 )
 
 // TestCreateRun_PerAgentRateLimit proves createRun (the single choke point

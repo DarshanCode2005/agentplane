@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // AuthResult is the output of a successful authentication.

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/models"
 )
 
 // postCommand posts a StreamingCommand to /threads/{threadID}/commands and

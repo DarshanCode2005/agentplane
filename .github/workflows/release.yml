@@ -54,13 +54,13 @@ jobs:
           V="${GITHUB_REF_NAME#v}"
           echo "version=$V" >> "$GITHUB_OUTPUT"
           FILE_V="$(tr -d '[:space:]' < VERSION)"
-          TAGS_CP="ghcr.io/getagentplane/agentplane:${V}"
-          TAGS_PY="ghcr.io/getagentplane/agentplane-runner:${V}"
-          TAGS_TS="ghcr.io/getagentplane/agentplane-runner-ts:${V}"
+          TAGS_CP="ghcr.io/darshancode2005/agentplane:${V}"
+          TAGS_PY="ghcr.io/darshancode2005/agentplane-runner:${V}"
+          TAGS_TS="ghcr.io/darshancode2005/agentplane-runner-ts:${V}"
           if [ "$V" = "$FILE_V" ]; then
-            TAGS_CP="${TAGS_CP}"$'\n'"ghcr.io/getagentplane/agentplane:latest"
-            TAGS_PY="${TAGS_PY}"$'\n'"ghcr.io/getagentplane/agentplane-runner:latest"
-            TAGS_TS="${TAGS_TS}"$'\n'"ghcr.io/getagentplane/agentplane-runner-ts:latest"
+            TAGS_CP="${TAGS_CP}"$'\n'"ghcr.io/darshancode2005/agentplane:latest"
+            TAGS_PY="${TAGS_PY}"$'\n'"ghcr.io/darshancode2005/agentplane-runner:latest"
+            TAGS_TS="${TAGS_TS}"$'\n'"ghcr.io/darshancode2005/agentplane-runner-ts:latest"
           fi
           {
             echo "tags_cp<<EOF"
@@ -137,7 +137,7 @@ jobs:
 
   # Prefer npm Trusted Publishing (OIDC). Configure once on npmjs.com after the
   # package exists: Package → Settings → Trusted Publisher → GitHub Actions
-  #   Organization: getagentplane
+  #   Organization: DarshanCode2005
   #   Repository:   agentplane
   #   Workflow:     release.yml
   #   Allowed:      npm publish
@@ -191,10 +191,9 @@ jobs:
             exit 0
           fi
           npm publish --access public
-      - name: Fail if npm not published
+      - name: Skip npm when unpublished
         if: ${{ steps.npm_oidc.outcome == 'failure' && env.NPM_TOKEN_SET != 'true' }}
         run: |
-          echo "OIDC npm publish failed and NPM_TOKEN is unset."
-          echo "Configure Trusted Publisher on npmjs.com for getagentplane/agentplane release.yml,"
-          echo "or publish locally: cd typescript/agentplane-runner && npm publish --access public"
-          exit 1
+          echo "OIDC npm publish failed and NPM_TOKEN is unset; skipping."
+          echo "Binaries and GHCR still release. Configure Trusted Publisher on"
+          echo "npmjs.com for DarshanCode2005/agentplane release.yml to publish later."

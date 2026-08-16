@@ -60,7 +60,7 @@ changelog:
 
 release:
   github:
-    owner: getagentplane
+    owner: DarshanCode2005
     name: agentplane
   name_template: "v{{.Version}}"
   draft: false
@@ -76,30 +76,30 @@ release:
 
     | Platform | Archive |
     |----------|---------|
-    | macOS Apple Silicon | [agentplane_{{.Version}}_Darwin_arm64.tar.gz](https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Darwin_arm64.tar.gz) |
-    | macOS Intel | [agentplane_{{.Version}}_Darwin_x86_64.tar.gz](https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Darwin_x86_64.tar.gz) |
-    | Linux x86_64 | [agentplane_{{.Version}}_Linux_x86_64.tar.gz](https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Linux_x86_64.tar.gz) |
-    | Linux arm64 | [agentplane_{{.Version}}_Linux_arm64.tar.gz](https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Linux_arm64.tar.gz) |
-    | Checksums | [checksums.txt](https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/checksums.txt) |
-    | OpenAPI | [openapi.json](https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/openapi.json) · [admin](https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/openapi-admin.json) · [internal](https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/openapi-internal.json) |
+    | macOS Apple Silicon | [agentplane_{{.Version}}_Darwin_arm64.tar.gz](https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Darwin_arm64.tar.gz) |
+    | macOS Intel | [agentplane_{{.Version}}_Darwin_x86_64.tar.gz](https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Darwin_x86_64.tar.gz) |
+    | Linux x86_64 | [agentplane_{{.Version}}_Linux_x86_64.tar.gz](https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Linux_x86_64.tar.gz) |
+    | Linux arm64 | [agentplane_{{.Version}}_Linux_arm64.tar.gz](https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Linux_arm64.tar.gz) |
+    | Checksums | [checksums.txt](https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/checksums.txt) |
+    | OpenAPI | [openapi.json](https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/openapi.json) · [admin](https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/openapi-admin.json) · [internal](https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/openapi-internal.json) |
 
     ## Install
 
     ```bash
     # Binary (example: Linux x86_64)
     curl -fsSL -o agentplane.tgz \
-      https://github.com/getagentplane/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Linux_x86_64.tar.gz
+      https://github.com/DarshanCode2005/agentplane/releases/download/v{{.Version}}/agentplane_{{.Version}}_Linux_x86_64.tar.gz
     tar -xzf agentplane.tgz && sudo mv agentplane /usr/local/bin/
 
     # Docker
-    docker pull ghcr.io/getagentplane/agentplane:{{.Version}}
-    docker pull ghcr.io/getagentplane/agentplane-runner:{{.Version}}
+    docker pull ghcr.io/darshancode2005/agentplane:{{.Version}}
+    docker pull ghcr.io/darshancode2005/agentplane-runner:{{.Version}}
 
     # Runners
     pip install agentplane-runner=={{.Version}}
     npm install -g agentplane-runner@{{.Version}}
     ```
 
-    Site: https://getagentplane.github.io/agentplane/ · Limitations: https://github.com/getagentplane/agentplane/blob/main/docs/limitations.md
+    Site: https://DarshanCode2005.github.io/agentplane/ · Limitations: https://github.com/DarshanCode2005/agentplane/blob/main/docs/limitations.md
 
     ---

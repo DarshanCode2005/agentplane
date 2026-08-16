@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/auth"
-	"github.com/getagentplane/agentplane/internal/connector"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/connector"
 )
 
 // ensureConnectorSessions wires a memory store when tests omit one.

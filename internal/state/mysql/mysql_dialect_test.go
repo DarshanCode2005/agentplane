@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/models"
 )
 
 // TestAgent_GoMapInsertionOrderDoesNotBumpVersion is a narrower claim

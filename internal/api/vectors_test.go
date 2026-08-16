@@ -10,7 +10,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/getagentplane/agentplane/internal/vectorstore/pgvector"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/pgvector"
 )
 
 // newTestEnvWithVectorStore attaches a real pgvector-backed store (needs

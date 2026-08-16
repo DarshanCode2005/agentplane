@@ -14,8 +14,8 @@ Minimal Kubernetes packaging for a multi-replica AgentPlane control plane
   multi-replica; without it the in-process transport only works for
   `replicaCount: 1`.
 - Container images: defaults pull
-  `ghcr.io/getagentplane/agentplane:latest` and
-  `ghcr.io/getagentplane/agentplane-runner:latest` (published on release tags).
+  `ghcr.io/darshancode2005/agentplane:latest` and
+  `ghcr.io/darshancode2005/agentplane-runner:latest` (published on release tags).
   Pin `image.tag` / `runner.image.tag` for production. For air-gapped/kind,
   build locally and override `image.repository` / `runner.image.repository`.
 

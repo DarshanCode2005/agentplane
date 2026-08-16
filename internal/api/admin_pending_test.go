@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/api"
-	"github.com/getagentplane/agentplane/internal/transport/inprocess"
+	"github.com/DarshanCode2005/agentplane/internal/api"
+	"github.com/DarshanCode2005/agentplane/internal/transport/inprocess"
 )
 
 func TestAdminPendingActions_NonSQLStoreReturns501(t *testing.T) {

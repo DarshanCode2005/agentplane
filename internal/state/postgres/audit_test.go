@@ -10,10 +10,10 @@ import (
 
 	"github.com/jackc/pgx/v5/pgconn"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/pagecursor"
-	"github.com/getagentplane/agentplane/internal/state/migrate"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/pagecursor"
+	"github.com/DarshanCode2005/agentplane/internal/state/migrate"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // Live coverage for the Phase 1 audit write path and migration v2.

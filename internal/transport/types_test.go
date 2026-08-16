@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/DarshanCode2005/agentplane/internal/transport"
 )
 
 // TestUserContext_WireFlattenExtra is the regression for the auth→tools

@@ -8,7 +8,7 @@ import (
 	"google.golang.org/grpc/metadata"
 	"google.golang.org/grpc/status"
 
-	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
 )
 
 // Runner auth is carried via gRPC metadata (not proto fields) so it applies

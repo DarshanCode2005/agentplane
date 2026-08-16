@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/models"
 )
 
 // TestAgentSchema_UpsertAndGet covers UpsertAgentSchema/GetAgentSchema --

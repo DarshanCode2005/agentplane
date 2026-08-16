@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
 )
 
 func TestAdminSession_LoginCookieAndCSRF(t *testing.T) {

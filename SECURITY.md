@@ -6,7 +6,7 @@ If you find a security vulnerability in AgentPlane, please **do not open a publi
 
 Instead, report it privately using one of these channels:
 
-1. **[GitHub Security Advisories](https://github.com/getagentplane/agentplane/security/advisories/new)** (preferred) -- lets you report privately and track the fix with maintainers before any public disclosure.
+1. **[GitHub Security Advisories](https://github.com/DarshanCode2005/agentplane/security/advisories/new)** (preferred) -- lets you report privately and track the fix with maintainers before any public disclosure.
 2. **Email**: [darshanthakaregsoc2023@gmail.com](mailto:darshanthakaregsoc2023@gmail.com) if you'd rather not use GitHub.
 
 Please include:

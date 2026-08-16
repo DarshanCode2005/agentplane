@@ -8,11 +8,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/auth"
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/pagecursor"
-	"github.com/getagentplane/agentplane/internal/policy"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/pagecursor"
+	"github.com/DarshanCode2005/agentplane/internal/policy"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // maxBreakGlassDuration is the hard ceiling for a single window mint.

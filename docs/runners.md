@@ -2,28 +2,27 @@
 
 > Deep dive moved from the root README. For a 60-second overview see the [root README](../README.md).
 
-## Install (published packages)
+## Install
 
 ```bash
-# Python — LangGraph runner (+ importable SDK)
-pip install agentplane-runner
+# Python: LangGraph runner (+ importable SDK), from this clone
+pip install -e python/
 agentplane-runner --config path/to/langgraph.json \
   --grpc-address 127.0.0.1:50051 \
   --http-address http://127.0.0.1:2026
 
-# TypeScript — LangGraph.js runner
-npm install -g agentplane-runner
-agentplane-runner --config path/to/langgraph.json \
+# TypeScript: LangGraph.js runner
+cd typescript/agentplane-runner && npm ci && npm run build
+npx agentplane-runner --config path/to/langgraph.json \
   --grpc-address 127.0.0.1:50051 \
   --http-address http://127.0.0.1:2026
 ```
 
-Pin with `==` / `@` when you need a fixed release. From a clone (dev),
 `pip install -e python/` then `python -m agentplane_runner` works the same way
 (`PYTHONPATH=python python -m agentplane_runner` also works once dependencies
 are installed some other way, e.g. `uv pip install -e python/`); TypeScript's
 `npx tsx src/cli.ts` needs `npm ci` in `typescript/agentplane-runner/` first.
-Framework adapters under `python/adapters/` are not on PyPI yet — use
+Framework adapters under `python/adapters/` are not packaged separately: use
 `PYTHONPATH` as below, after installing each adapter's own dependencies (see
 each adapter's README).
 

@@ -7,10 +7,10 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/pagecursor"
-	"github.com/getagentplane/agentplane/internal/policy"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/pagecursor"
+	"github.com/DarshanCode2005/agentplane/internal/policy"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 // policyGrantStore is the SQL Admin CRUD surface for durable grants.

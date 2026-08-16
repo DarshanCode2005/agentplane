@@ -9,7 +9,7 @@ import (
 
 	_ "modernc.org/sqlite"
 
-	"github.com/getagentplane/agentplane/internal/state/migrate"
+	"github.com/DarshanCode2005/agentplane/internal/state/migrate"
 )
 
 func openMem(t *testing.T) *sql.DB {

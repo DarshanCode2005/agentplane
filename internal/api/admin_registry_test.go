@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/models"
-	"github.com/getagentplane/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/models"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
 )
 
 func mkEntry(name, displayName string) *models.RegistryEntry {

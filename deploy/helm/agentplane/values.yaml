@@ -6,9 +6,9 @@
 replicaCount: 2
 
 image:
-  # Published on release tags: ghcr.io/getagentplane/agentplane:<version>
+  # Published on release tags: ghcr.io/darshancode2005/agentplane:<version>
   # Default follows :latest from the Release workflow; pin tag for prod.
-  repository: ghcr.io/getagentplane/agentplane
+  repository: ghcr.io/darshancode2005/agentplane
   tag: latest
   pullPolicy: IfNotPresent
 
@@ -205,7 +205,7 @@ runner:
   enabled: true
   replicaCount: 1
   image:
-    repository: ghcr.io/getagentplane/agentplane-runner
+    repository: ghcr.io/darshancode2005/agentplane-runner
     tag: latest
     pullPolicy: IfNotPresent
   resources: {}

@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/policy"
+	"github.com/DarshanCode2005/agentplane/internal/policy"
 )
 
 func TestStaticGrantAllowDeny(t *testing.T) {

@@ -3,8 +3,8 @@ package api_test
 import (
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/api"
-	"github.com/getagentplane/agentplane/internal/config"
+	"github.com/DarshanCode2005/agentplane/internal/api"
+	"github.com/DarshanCode2005/agentplane/internal/config"
 )
 
 func TestAliasResolver_NonAliasPassesThrough(t *testing.T) {

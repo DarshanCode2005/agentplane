@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/connector"
+	"github.com/DarshanCode2005/agentplane/internal/connector"
 )
 
 // TestLoadConnectorConfigs_RealYAML guards against a regression where

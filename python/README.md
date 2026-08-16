@@ -1,6 +1,6 @@
 # agentplane-runner
 
-**Python runner for [AgentPlane](https://github.com/getagentplane/agentplane)** — a self-hosted
+**Python runner for [AgentPlane](https://github.com/DarshanCode2005/agentplane)** — a self-hosted
 [Agent Protocol](https://github.com/langchain-ai/agent-protocol) control plane.
 
 This package is the process that **does the work**: it connects to a AgentPlane
@@ -19,12 +19,12 @@ status back so clients see live SSE / WebSocket progress in the Admin UI.
 
 | | |
 |---|---|
-| **PyPI** | `pip install agentplane-runner` |
+| **Install** | `pip install -e python/` from this clone |
 | **CLI** | `agentplane-runner` · `python -m agentplane_runner` |
-| **Companion (TS)** | [`agentplane-runner` on npm](https://www.npmjs.com/package/agentplane-runner) |
-| **Control plane** | [GitHub Releases](https://github.com/getagentplane/agentplane/releases) · `ghcr.io/getagentplane/agentplane` |
-| **Docs** | [Runners](https://github.com/getagentplane/agentplane/blob/main/docs/runners.md) · [Quick start](https://github.com/getagentplane/agentplane/blob/main/docs/quickstart.md) · [Site](https://getagentplane.github.io/agentplane/) |
-| **License** | [BUSL-1.1](https://github.com/getagentplane/agentplane/blob/main/LICENSE) |
+| **Companion (TS)** | [`typescript/agentplane-runner`](https://github.com/DarshanCode2005/agentplane/tree/main/typescript/agentplane-runner) |
+| **Control plane** | [GitHub Releases](https://github.com/DarshanCode2005/agentplane/releases) · `ghcr.io/darshancode2005/agentplane` |
+| **Docs** | [Runners](https://github.com/DarshanCode2005/agentplane/blob/main/docs/runners.md) · [Quick start](https://github.com/DarshanCode2005/agentplane/blob/main/docs/quickstart.md) · [Site](https://DarshanCode2005.github.io/agentplane/) |
+| **License** | [BUSL-1.1](https://github.com/DarshanCode2005/agentplane/blob/main/LICENSE) |
 
 ---
 
@@ -40,7 +40,7 @@ upgrade LangGraph without redeploying the Go binary.
 ## Install
 
 ```bash
-pip install agentplane-runner
+pip install -e python/
 ```
 
 Requires **Python 3.11+**. Pulls in LangGraph, gRPC, checkpoint Postgres support,
@@ -54,13 +54,13 @@ httpx, uvicorn, and OpenTelemetry exporters (see `pyproject.toml`).
 
 ```bash
 # Docker
-docker pull ghcr.io/getagentplane/agentplane:latest
+docker pull ghcr.io/darshancode2005/agentplane:latest
 docker run --rm -p 2026:2026 -p 50051:50051 \
   -e AGENTPLANE_ALLOW_INSECURE_SERVE=1 \
-  ghcr.io/getagentplane/agentplane:latest \
+  ghcr.io/darshancode2005/agentplane:latest \
   dev --config /app/examples/echo_agent/langgraph.json
 
-# or binary from https://github.com/getagentplane/agentplane/releases
+# or binary from https://github.com/DarshanCode2005/agentplane/releases
 ```
 
 **2. Runner** (this package):
@@ -85,7 +85,7 @@ Minimal `langgraph.json`:
 }
 ```
 
-Examples live in the [AgentPlane repo](https://github.com/getagentplane/agentplane/tree/main/examples)
+Examples live in the [AgentPlane repo](https://github.com/DarshanCode2005/agentplane/tree/main/examples)
 (`echo_agent`, `react_agent`, `approval_agent`, …).
 
 ---
@@ -107,7 +107,7 @@ Examples live in the [AgentPlane repo](https://github.com/getagentplane/agentpla
 CrewAI, LlamaIndex, AutoGen, and plain LangChain runners live under
 `python/adapters/` in the AgentPlane source tree and share
 `agentplane_runner.generic_worker`. Install those from a clone with an isolated venv
-when you need them — see [docs/runners.md](https://github.com/getagentplane/agentplane/blob/main/docs/runners.md).
+when you need them — see [docs/runners.md](https://github.com/DarshanCode2005/agentplane/blob/main/docs/runners.md).
 
 ---
 
@@ -130,19 +130,19 @@ when you need them — see [docs/runners.md](https://github.com/getagentplane/ag
 
 | Artifact | Install |
 |----------|---------|
-| Control plane binary | [GitHub Releases](https://github.com/getagentplane/agentplane/releases) |
-| Control plane image | `docker pull ghcr.io/getagentplane/agentplane:latest` |
-| Python runner image | `docker pull ghcr.io/getagentplane/agentplane-runner:latest` |
-| TypeScript runner | `npm install -g agentplane-runner` |
-| Helm | [`deploy/helm/agentplane`](https://github.com/getagentplane/agentplane/tree/main/deploy/helm/agentplane) |
+| Control plane binary | [GitHub Releases](https://github.com/DarshanCode2005/agentplane/releases) |
+| Control plane image | `docker pull ghcr.io/darshancode2005/agentplane:latest` |
+| Python runner image | `docker pull ghcr.io/darshancode2005/agentplane-runner:latest` |
+| TypeScript runner | `npm ci && npm run build` in `typescript/agentplane-runner/` |
+| Helm | [`deploy/helm/agentplane`](https://github.com/DarshanCode2005/agentplane/tree/main/deploy/helm/agentplane) |
 
 ---
 
 ## Links
 
-- Homepage: https://getagentplane.github.io/agentplane/
-- Source: https://github.com/getagentplane/agentplane/tree/main/python
-- Issues: https://github.com/getagentplane/agentplane/issues
-- Changelog: https://github.com/getagentplane/agentplane/blob/main/CHANGELOG.md
-- Known limitations: https://github.com/getagentplane/agentplane/blob/main/docs/limitations.md
-- Security: https://github.com/getagentplane/agentplane/blob/main/SECURITY.md
+- Homepage: https://DarshanCode2005.github.io/agentplane/
+- Source: https://github.com/DarshanCode2005/agentplane/tree/main/python
+- Issues: https://github.com/DarshanCode2005/agentplane/issues
+- Changelog: https://github.com/DarshanCode2005/agentplane/blob/main/CHANGELOG.md
+- Known limitations: https://github.com/DarshanCode2005/agentplane/blob/main/docs/limitations.md
+- Security: https://github.com/DarshanCode2005/agentplane/blob/main/SECURITY.md

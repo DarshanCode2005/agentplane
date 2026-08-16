@@ -8,9 +8,9 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/getagentplane/agentplane/internal/auth"
-	"github.com/getagentplane/agentplane/internal/tenant"
-	"github.com/getagentplane/agentplane/internal/transport"
+	"github.com/DarshanCode2005/agentplane/internal/auth"
+	"github.com/DarshanCode2005/agentplane/internal/tenant"
+	"github.com/DarshanCode2005/agentplane/internal/transport"
 )
 
 type mapInflight map[string]*transport.RunAssignment

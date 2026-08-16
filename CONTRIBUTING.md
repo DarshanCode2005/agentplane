@@ -27,7 +27,7 @@ bury `Dockerfile*` / `docker-compose*.yml` under `deploy/` (compose
 ## Development setup
 
 ```bash
-git clone https://github.com/getagentplane/agentplane
+git clone https://github.com/DarshanCode2005/agentplane
 cd agentplane
 make build
 ```

@@ -8,13 +8,13 @@ import (
 	"log/slog"
 	"os"
 
-	"github.com/getagentplane/agentplane/internal/config"
-	"github.com/getagentplane/agentplane/internal/state/migrate"
-	"github.com/getagentplane/agentplane/internal/vectorstore"
-	"github.com/getagentplane/agentplane/internal/vectorstore/pgvector"
-	pineconestore "github.com/getagentplane/agentplane/internal/vectorstore/pinecone"
-	"github.com/getagentplane/agentplane/internal/vectorstore/qdrant"
-	weaviatestore "github.com/getagentplane/agentplane/internal/vectorstore/weaviate"
+	"github.com/DarshanCode2005/agentplane/internal/config"
+	"github.com/DarshanCode2005/agentplane/internal/state/migrate"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/pgvector"
+	pineconestore "github.com/DarshanCode2005/agentplane/internal/vectorstore/pinecone"
+	"github.com/DarshanCode2005/agentplane/internal/vectorstore/qdrant"
+	weaviatestore "github.com/DarshanCode2005/agentplane/internal/vectorstore/weaviate"
 )
 
 // vectorDowngrader is implemented by backends with a real Down step

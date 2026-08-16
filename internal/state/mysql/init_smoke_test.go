@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/getagentplane/agentplane/internal/state/mysql"
+	"github.com/DarshanCode2005/agentplane/internal/state/mysql"
 )
 
 // Live schema smoke test for checkpoint 1. Skips when MySQL isn't up
